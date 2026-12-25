@@ -1,0 +1,5503 @@
+{
+  "app": "BSEB STUDY HUB",
+  "subject": "Hindi",
+  "class": 12,
+  "language": [
+    "hi",
+    "en"
+  ],
+  "batch": 1,
+  "question_count": 183,
+  "questions": [
+    {
+      "id": "HIN12-001",
+      "question": "‘कामायनी’ के रचयिता कौन हैं?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "जयशंकर प्रसाद",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "प्रेमचंद",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "रामधारी सिंह दिनकर",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "सुमित्रानंदन पंत",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "‘कामायनी’ जयशंकर प्रसाद की प्रसिद्ध महाकाव्यात्मक रचना है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-002",
+      "question": "‘गोदान’ उपन्यास के लेखक कौन हैं?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "यशपाल",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "प्रेमचंद",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "फणीश्वरनाथ रेणु",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "अज्ञेय",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "‘गोदान’ प्रेमचंद का प्रसिद्ध उपन्यास है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-003",
+      "question": "‘रश्मिरथी’ के रचयिता कौन हैं?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "महादेवी वर्मा",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "निराला",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "रामधारी सिंह दिनकर",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "हरिवंश राय बच्चन",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "C",
+      "explanation": "‘रश्मिरथी’ रामधारी सिंह दिनकर की प्रसिद्ध काव्य-कृति है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-004",
+      "question": "‘मैला आँचल’ किसकी रचना है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "फणीश्वरनाथ रेणु",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "प्रेमचंद",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "जैनेंद्र कुमार",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "अज्ञेय",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "‘मैला आँचल’ फणीश्वरनाथ रेणु का प्रसिद्ध आंचलिक उपन्यास है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-005",
+      "question": "‘यामा’ की रचयिता कौन हैं?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "सुभद्रा कुमारी चौहान",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "महादेवी वर्मा",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "मन्नू भंडारी",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "कृष्णा सोबती",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "‘यामा’ महादेवी वर्मा की काव्य-कृति है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-006",
+      "question": "‘मधुशाला’ के रचयिता कौन हैं?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "हरिवंश राय बच्चन",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "दिनकर",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "प्रसाद",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "निराला",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "‘मधुशाला’ हरिवंश राय बच्चन की प्रसिद्ध कृति है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-007",
+      "question": "‘परिमल’ किस कवि की कृति है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "सुमित्रानंदन पंत",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "सूर्यकांत त्रिपाठी ‘निराला’",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "जयशंकर प्रसाद",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "मैथिलीशरण गुप्त",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "‘परिमल’ निराला का काव्य-संग्रह है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-008",
+      "question": "‘भारत-भारती’ के रचयिता कौन हैं?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "मैथिलीशरण गुप्त",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "दिनकर",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "प्रेमचंद",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "माखनलाल चतुर्वेदी",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "‘भारत-भारती’ मैथिलीशरण गुप्त की प्रसिद्ध रचना है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-009",
+      "question": "‘झाँसी की रानी’ कविता किसने लिखी?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "महादेवी वर्मा",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "सुभद्रा कुमारी चौहान",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "सरोजिनी नायडू",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "मीरा",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "‘झाँसी की रानी’ कविता सुभद्रा कुमारी चौहान ने लिखी।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-010",
+      "question": "‘पंच परमेश्वर’ कहानी के लेखक कौन हैं?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "प्रेमचंद",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "रेणु",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "मोहन राकेश",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "भीष्म साहनी",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "‘पंच परमेश्वर’ प्रेमचंद की कहानी है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-011",
+      "question": "‘नीलकंठ’ की लेखिका कौन हैं?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "महादेवी वर्मा",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "मन्नू भंडारी",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "शिवानी",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "सुभद्रा कुमारी चौहान",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "‘नीलकंठ’ महादेवी वर्मा के संस्मरणात्मक गद्य से जुड़ी रचना है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-012",
+      "question": "‘अंधेर नगरी’ के लेखक कौन हैं?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "भारतेंदु हरिश्चंद्र",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "जयशंकर प्रसाद",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "मोहन राकेश",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "भारतेन्दु केशव",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "‘अंधेर नगरी’ भारतेंदु हरिश्चंद्र का प्रसिद्ध नाटक है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-013",
+      "question": "हिंदी दिवस कब मनाया जाता है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "10 जनवरी",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "14 सितंबर",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "15 अगस्त",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "26 जनवरी",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "14 सितंबर को हिंदी दिवस मनाया जाता है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-014",
+      "question": "हिंदी की लिपि कौन-सी है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "रोमन",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "गुरुमुखी",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "देवनागरी",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "फारसी",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "C",
+      "explanation": "मानक हिंदी की लिपि देवनागरी है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-015",
+      "question": "‘विद्यालय’ का सही संधि-विच्छेद क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "विद्या + आलय",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "विद्य + आलय",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "विद्या + लय",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "विद् + यालय",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "विद्यालय = विद्या + आलय; यह दीर्घ स्वर संधि का उदाहरण है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-016",
+      "question": "‘महेश’ का संधि-विच्छेद क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "महा + ईश",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "महि + ईश",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "महा + एश",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "महे + श",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "महेश = महा + ईश; आ और ई के मेल से ए बनता है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-017",
+      "question": "‘राजपुत्र’ में कौन-सा समास है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "द्वंद्व",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "तत्पुरुष",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "बहुव्रीहि",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "अव्ययीभाव",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "राजपुत्र का अर्थ राजा का पुत्र है; यह संबंध तत्पुरुष समास है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-018",
+      "question": "‘नीलकंठ’ (शिव के अर्थ में) कौन-सा समास है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "कर्मधारय",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "द्विगु",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "बहुव्रीहि",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "द्वंद्व",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "C",
+      "explanation": "जिसका कंठ नीला है—ऐसे अन्य का बोध होता है, इसलिए बहुव्रीहि समास है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-019",
+      "question": "‘दिन-रात’ में कौन-सा समास है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "द्वंद्व",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "तत्पुरुष",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "कर्मधारय",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "अव्ययीभाव",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "दिन और रात—दोनों पद समान महत्व रखते हैं; यह द्वंद्व समास है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-020",
+      "question": "‘यथाशक्ति’ में कौन-सा समास है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "बहुव्रीहि",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "अव्ययीभाव",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "द्विगु",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "द्वंद्व",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "यथाशक्ति का अर्थ शक्ति के अनुसार है; यह अव्ययीभाव समास है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-021",
+      "question": "‘सुंदर’ का विलोम शब्द क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "मनोहर",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "कुरूप",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "आकर्षक",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "सुशील",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "‘कुरूप’ सुंदर का विलोम है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-022",
+      "question": "‘आकाश’ का पर्यायवाची शब्द कौन-सा है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "पवन",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "गगन",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "अनल",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "नीर",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "गगन, नभ और अंबर आकाश के पर्यायवाची हैं।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-023",
+      "question": "‘जल’ का पर्यायवाची कौन-सा है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "नीर",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "अनल",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "पवन",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "धरा",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "नीर जल का पर्यायवाची है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-024",
+      "question": "‘अंधकार’ का विलोम क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "रात्रि",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "तम",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "प्रकाश",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "छाया",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "C",
+      "explanation": "प्रकाश, अंधकार का विलोम है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-025",
+      "question": "‘जो कभी न मरे’ के लिए एक शब्द क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "अजर",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "अमर",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "अज्ञात",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "अटल",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "जो कभी न मरे, उसे अमर कहते हैं।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-026",
+      "question": "‘जो सब कुछ जानता हो’ के लिए एक शब्द है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "सर्वज्ञ",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "अल्पज्ञ",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "विज्ञ",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "अज्ञ",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "सर्वज्ञ का अर्थ है सब कुछ जानने वाला।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-027",
+      "question": "‘नाक कटना’ मुहावरे का अर्थ क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "चोट लगना",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "अपमान होना",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "बीमार होना",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "डर जाना",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "‘नाक कटना’ का अर्थ अपमानित होना है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-028",
+      "question": "‘आँखों का तारा’ मुहावरे का अर्थ क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "बहुत प्रिय",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "बहुत क्रोधित",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "बहुत चालाक",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "बहुत दूर",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "यह मुहावरा अत्यंत प्रिय व्यक्ति के लिए प्रयोग होता है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-029",
+      "question": "‘दाँत खट्टे करना’ का अर्थ क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "खाना खाना",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "बुरी तरह परास्त करना",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "हँसना",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "डरना",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "इस मुहावरे का अर्थ किसी को बुरी तरह हराना है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-030",
+      "question": "‘हाथ पर हाथ धरे बैठना’ का अर्थ क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "काम में लगे रहना",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "निष्क्रिय बैठे रहना",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "मदद करना",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "जल्दी करना",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "इसका अर्थ बिना काम किए बैठे रहना है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-031",
+      "question": "‘वह स्कूल जाता है।’ वाक्य में क्रिया कौन-सी है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "वह",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "स्कूल",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "जाता है",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "है",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "C",
+      "explanation": "‘जाता है’ क्रिया है, जो कार्य का बोध कराती है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-032",
+      "question": "‘राम ने फल खाया।’ वाक्य में कर्ता कौन है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "फल",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "खाया",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "ने",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "राम",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "D",
+      "explanation": "जिसने कार्य किया, वह कर्ता है—यहाँ राम।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-033",
+      "question": "‘लाल फूल’ में विशेषण कौन-सा है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "फूल",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "लाल",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "में",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "कोई नहीं",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "‘लाल’ शब्द फूल की विशेषता बताता है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-034",
+      "question": "‘मैं’ कौन-सा सर्वनाम है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "पुरुषवाचक",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "निश्चयवाचक",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "प्रश्नवाचक",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "संबंधवाचक",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "‘मैं’ उत्तम पुरुषवाचक सर्वनाम है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-035",
+      "question": "‘ईमानदारी’ कौन-सी संज्ञा है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "व्यक्तिवाचक",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "जातिवाचक",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "भाववाचक",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "द्रव्यवाचक",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "C",
+      "explanation": "ईमानदारी एक गुण/भाव का नाम है, इसलिए भाववाचक संज्ञा है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-036",
+      "question": "‘लड़का’ का बहुवचन क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "लड़की",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "लड़के",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "लड़कों",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "लड़कियाँ",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "‘लड़का’ का सामान्य बहुवचन ‘लड़के’ है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-037",
+      "question": "‘कवि’ का स्त्रीलिंग क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "कविका",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "कवयित्री",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "कविनी",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "कविता",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "‘कवि’ का स्त्रीलिंग ‘कवयित्री’ है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-038",
+      "question": "‘सज्जन’ का विलोम क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "सुजन",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "दुर्जन",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "जन",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "महाजन",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "दुर्जन, सज्जन का विलोम है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-039",
+      "question": "‘पृथ्वी’ का पर्यायवाची कौन-सा है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "धरा",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "अंबर",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "पावक",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "समीर",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "धरा, भूमि और वसुंधरा पृथ्वी के पर्यायवाची हैं।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-040",
+      "question": "‘कमल’ का पर्यायवाची कौन-सा है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "पंकज",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "पर्वत",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "पवन",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "पावक",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "पंकज कमल का पर्यायवाची है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-041",
+      "question": "‘अग्नि’ का पर्यायवाची क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "अनल",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "अंबु",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "नभ",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "धरा",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "अनल अग्नि का पर्यायवाची है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-042",
+      "question": "‘जो पढ़ा-लिखा न हो’ के लिए एक शब्द है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "साक्षर",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "निरक्षर",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "विद्वान",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "शिक्षित",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "निरक्षर का अर्थ है जो पढ़ना-लिखना न जानता हो।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-043",
+      "question": "‘जो दूसरों का भला करे’ उसे क्या कहते हैं?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "परोपकारी",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "स्वार्थी",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "कृतघ्न",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "निर्दयी",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "परोपकारी वह है जो दूसरों का हित करे।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-044",
+      "question": "‘कम बोलने वाला’ के लिए एक शब्द है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "वाचाल",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "मितभाषी",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "बहुभाषी",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "वक्ता",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "मितभाषी व्यक्ति कम और नपा-तुला बोलता है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-045",
+      "question": "‘चार चाँद लगाना’ मुहावरे का अर्थ क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "रात होना",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "शोभा बढ़ाना",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "चाँद देखना",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "नुकसान करना",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "इसका अर्थ किसी चीज की सुंदरता या प्रतिष्ठा बढ़ाना है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-046",
+      "question": "‘पानी-पानी होना’ का अर्थ क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "भीग जाना",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "लज्जित होना",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "प्यास लगना",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "खुश होना",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "इस मुहावरे का अर्थ बहुत लज्जित होना है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-047",
+      "question": "‘नौ दो ग्यारह होना’ का अर्थ क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "गिनती करना",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "भाग जाना",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "जोड़ना",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "रुक जाना",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "इस मुहावरे का अर्थ भाग जाना है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-048",
+      "question": "‘आसमान सिर पर उठाना’ का अर्थ क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "ऊँचा कूदना",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "बहुत शोर मचाना",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "आकाश देखना",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "मेहनत करना",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "इसका अर्थ बहुत शोर-गुल करना है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-049",
+      "question": "‘करुण रस’ का स्थायी भाव क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "रति",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "शोक",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "क्रोध",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "उत्साह",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "करुण रस का स्थायी भाव शोक है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-050",
+      "question": "‘वीर रस’ का स्थायी भाव क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "भय",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "हास",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "उत्साह",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "विस्मय",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "C",
+      "explanation": "वीर रस का स्थायी भाव उत्साह है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-051",
+      "question": "‘हास्य रस’ का स्थायी भाव क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "हास",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "शोक",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "रति",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "निर्वेद",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "हास्य रस का स्थायी भाव हास है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-052",
+      "question": "‘रौद्र रस’ का स्थायी भाव क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "क्रोध",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "भय",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "जुगुप्सा",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "उत्साह",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "रौद्र रस का स्थायी भाव क्रोध है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-053",
+      "question": "‘श्रृंगार रस’ का स्थायी भाव क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "रति",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "शोक",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "क्रोध",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "भय",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "श्रृंगार रस का स्थायी भाव रति है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-054",
+      "question": "‘उपमा अलंकार’ में किसका विधान होता है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "विरोध",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "तुलना",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "अतिशयोक्ति",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "ध्वनि",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "उपमा अलंकार में समान गुण के आधार पर तुलना की जाती है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-055",
+      "question": "‘चरण-कमल’ में कौन-सा अलंकार है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "उपमा",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "रूपक",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "यमक",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "अनुप्रास",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "चरणों पर कमल का सीधा आरोप है; यह रूपक अलंकार का उदाहरण है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-056",
+      "question": "एक ही वर्ण की बार-बार आवृत्ति से कौन-सा अलंकार होता है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "श्लेष",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "अनुप्रास",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "रूपक",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "उपमा",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "एक वर्ण की आवृत्ति से अनुप्रास अलंकार होता है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-057",
+      "question": "‘कनक-कनक ते सौ गुनी’ में कौन-सा अलंकार माना जाता है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "यमक",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "उपमा",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "रूपक",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "अनुप्रास",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "एक ही शब्द की अलग-अलग अर्थों में आवृत्ति यमक अलंकार है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-058",
+      "question": "‘मुख चंद्रमा के समान सुंदर है’ में कौन-सा अलंकार है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "रूपक",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "उपमा",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "श्लेष",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "यमक",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "‘के समान’ द्वारा तुलना होने से उपमा अलंकार है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-059",
+      "question": "भाषा की सबसे छोटी ध्वनि इकाई क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "शब्द",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "वाक्य",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "वर्ण",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "पद",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "C",
+      "explanation": "वर्ण भाषा की सबसे छोटी ध्वनि इकाई है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-060",
+      "question": "वर्णों के सार्थक समूह को क्या कहते हैं?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "शब्द",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "ध्वनि",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "लिपि",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "वाक्य",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "सार्थक वर्ण-समूह शब्द कहलाता है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-061",
+      "question": "पूर्ण अर्थ प्रकट करने वाले शब्द-समूह को क्या कहते हैं?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "वर्ण",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "वाक्य",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "ध्वनि",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "उपसर्ग",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "पूर्ण अर्थ देने वाला शब्द-समूह वाक्य कहलाता है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-062",
+      "question": "‘अति’ किसका उदाहरण है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "प्रत्यय",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "उपसर्ग",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "समास",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "संधि",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "‘अति’ शब्द के पहले जुड़कर अर्थ में विशेषता लाता है, इसलिए उपसर्ग है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-063",
+      "question": "‘सुंदरता’ शब्द में प्रत्यय कौन-सा है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "सु",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "दर",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "ता",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "रता",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "C",
+      "explanation": "‘सुंदर’ में ‘ता’ प्रत्यय जुड़कर ‘सुंदरता’ बना है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-064",
+      "question": "‘अनुशासन’ शब्द में उपसर्ग कौन-सा है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "अनु",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "शासन",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "अन",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "शन",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "‘अनु’ उपसर्ग ‘शासन’ से पहले जुड़ा है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-065",
+      "question": "‘दुर्भाग्य’ में उपसर्ग कौन-सा है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "भाग्य",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "दुर्",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "भा",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "य",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "‘दुर्’ उपसर्ग से ‘दुर्भाग्य’ शब्द बना है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-066",
+      "question": "‘मानवता’ में मूल शब्द क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "मान",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "मानव",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "वता",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "ता",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "‘मानव’ मूल शब्द है और ‘ता’ प्रत्यय है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-067",
+      "question": "‘राम और श्याम आए।’ वाक्य में समुच्चयबोधक शब्द कौन-सा है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "राम",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "और",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "श्याम",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "आए",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "‘और’ दो पदों को जोड़ता है; यह समुच्चयबोधक अव्यय है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-068",
+      "question": "‘धीरे-धीरे’ कौन-सा शब्द-भेद है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "संज्ञा",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "सर्वनाम",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "क्रिया-विशेषण",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "विशेषण",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "C",
+      "explanation": "‘धीरे-धीरे’ क्रिया के होने की रीति बताता है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-069",
+      "question": "‘वाह! कितना सुंदर दृश्य है।’ में कौन-सा विराम-चिह्न ‘वाह’ के बाद है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "पूर्ण विराम",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "अल्प विराम",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "विस्मयादिबोधक",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "प्रश्नवाचक",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "C",
+      "explanation": "आश्चर्य या भाव व्यक्त करने के लिए विस्मयादिबोधक चिह्न (!) आता है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-070",
+      "question": "प्रश्न पूछने के अंत में कौन-सा चिह्न लगता है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "।",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "?",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "!",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": ";",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "प्रश्नवाचक वाक्य के अंत में प्रश्नचिह्न (?) लगता है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-071",
+      "question": "‘कृपया बैठिए।’ किस प्रकार का वाक्य है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "प्रश्नवाचक",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "आज्ञार्थक/अनुरोधवाचक",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "विस्मयादिबोधक",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "निषेधवाचक",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "यह विनम्र अनुरोध व्यक्त करता है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-072",
+      "question": "‘यदि वर्षा होगी तो फसल अच्छी होगी।’ किस प्रकार का वाक्य है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "सरल",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "संयुक्त",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "मिश्र",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "विस्मयादिबोधक",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "C",
+      "explanation": "इसमें आश्रित उपवाक्य और प्रधान उपवाक्य हैं; यह मिश्र वाक्य है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-073",
+      "question": "‘सूर्य निकला और अंधकार मिट गया।’ किस प्रकार का वाक्य है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "सरल",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "संयुक्त",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "मिश्र",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "प्रश्नवाचक",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "दो स्वतंत्र उपवाक्य ‘और’ से जुड़े हैं; यह संयुक्त वाक्य है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-074",
+      "question": "‘मोहन पुस्तक पढ़ता है।’ किस काल का वाक्य है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "भूतकाल",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "वर्तमान काल",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "भविष्यत् काल",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "आज्ञार्थक",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "‘पढ़ता है’ वर्तमान में होने वाली क्रिया बताता है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-075",
+      "question": "‘सीता कल आएगी।’ किस काल का वाक्य है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "वर्तमान",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "भूत",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "भविष्यत्",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "पूर्ण भूत",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "C",
+      "explanation": "‘आएगी’ आने वाले समय का बोध कराता है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-076",
+      "question": "‘वह कल आया था।’ किस काल का वाक्य है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "वर्तमान",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "भूत",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "भविष्यत्",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "संदेह",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "‘आया था’ बीते हुए समय को बताता है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-077",
+      "question": "‘गंगा’ कौन-सी संज्ञा है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "जातिवाचक",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "व्यक्तिवाचक",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "भाववाचक",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "समूहवाचक",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "गंगा एक विशिष्ट नदी का नाम है, इसलिए व्यक्तिवाचक संज्ञा है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-078",
+      "question": "‘सेना’ कौन-सी संज्ञा है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "व्यक्तिवाचक",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "भाववाचक",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "समूहवाचक",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "द्रव्यवाचक",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "C",
+      "explanation": "सेना व्यक्तियों के समूह का बोध कराती है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-079",
+      "question": "‘सोना’ (धातु) कौन-सी संज्ञा है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "द्रव्यवाचक",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "भाववाचक",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "व्यक्तिवाचक",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "समूहवाचक",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "सोना एक पदार्थ/धातु का नाम है; यह द्रव्यवाचक संज्ञा है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-080",
+      "question": "‘बचपन’ कौन-सी संज्ञा है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "जातिवाचक",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "भाववाचक",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "व्यक्तिवाचक",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "समूहवाचक",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "बचपन अवस्था या भाव का नाम है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-081",
+      "question": "‘पुस्तक’ का बहुवचन क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "पुस्तकें",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "पुस्तकों",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "पुस्तका",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "पुस्तकी",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "‘पुस्तक’ का बहुवचन ‘पुस्तकें’ है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-082",
+      "question": "‘नदी’ का बहुवचन क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "नदियाँ",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "नदीयों",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "नदिया",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "नदिए",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "‘नदी’ का बहुवचन ‘नदियाँ’ है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-083",
+      "question": "‘अच्छा’ का विलोम क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "श्रेष्ठ",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "बुरा",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "सुंदर",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "उत्तम",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "‘बुरा’ अच्छा का विलोम है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-084",
+      "question": "‘लाभ’ का विलोम क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "फायदा",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "हानि",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "आय",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "उन्नति",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "‘हानि’ लाभ का विलोम है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-085",
+      "question": "‘उन्नति’ का विलोम क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "प्रगति",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "विकास",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "अवनति",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "सफलता",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "C",
+      "explanation": "‘अवनति’ उन्नति का विलोम है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-086",
+      "question": "‘स्वतंत्र’ का विलोम क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "आजाद",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "परतंत्र",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "मुक्त",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "स्वाधीन",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "‘परतंत्र’ स्वतंत्र का विलोम है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-087",
+      "question": "‘नवीन’ का पर्यायवाची क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "पुरातन",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "नया",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "प्राचीन",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "जीर्ण",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "नया, नवीन का समानार्थी शब्द है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-088",
+      "question": "‘सूर्य’ का पर्यायवाची कौन-सा है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "रवि",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "शशि",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "निशा",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "मेघ",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "रवि सूर्य का पर्यायवाची है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-089",
+      "question": "‘चंद्रमा’ का पर्यायवाची कौन-सा है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "भानु",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "शशि",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "दिनकर",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "अनल",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "शशि चंद्रमा का पर्यायवाची है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-090",
+      "question": "‘वायु’ का पर्यायवाची कौन-सा है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "पवन",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "पंकज",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "पृथ्वी",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "सलिल",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "पवन वायु का पर्यायवाची है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-091",
+      "question": "‘रात’ का तत्सम शब्द क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "रात्रि",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "रात्री",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "निशा",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "संध्या",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "‘रात्रि’ संस्कृत का तत्सम रूप है; ‘रात’ तद्भव रूप है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-092",
+      "question": "‘दूध’ का तत्सम शब्द क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "दुग्ध",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "दधि",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "क्षीरज",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "पयोधर",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "‘दुग्ध’ ‘दूध’ का तत्सम शब्द है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-093",
+      "question": "‘आग’ का तत्सम शब्द क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "अग्नि",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "अनल",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "ज्वाला",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "पावक",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "‘अग्नि’ तत्सम है और ‘आग’ उसका तद्भव रूप है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-094",
+      "question": "‘हाथ’ का तत्सम शब्द क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "हस्त",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "कर",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "भुजा",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "पाणि",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "‘हस्त’ ‘हाथ’ का तत्सम शब्द है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-095",
+      "question": "‘जो ईश्वर में विश्वास रखता हो’ उसे क्या कहते हैं?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "नास्तिक",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "आस्तिक",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "अज्ञेय",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "संदेहवादी",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "आस्तिक व्यक्ति ईश्वर या ईश्वरीय सत्ता में विश्वास रखता है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-096",
+      "question": "‘जिसका कोई शत्रु न हो’ के लिए एक शब्द है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "अजातशत्रु",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "शत्रुघ्न",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "मित्रहीन",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "निर्भय",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "अजातशत्रु का अर्थ है जिसका कोई शत्रु उत्पन्न न हुआ हो।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-097",
+      "question": "‘जो देखने योग्य हो’ के लिए एक शब्द है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "दर्शनीय",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "श्रवणीय",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "पठनीय",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "लेखनीय",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "दर्शनीय का अर्थ है देखने योग्य।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-098",
+      "question": "‘जो सुनने योग्य हो’ के लिए एक शब्द है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "पठनीय",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "श्रवणीय",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "दर्शनीय",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "स्मरणीय",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "श्रवणीय का अर्थ है सुनने योग्य।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-099",
+      "question": "‘जो क्षमा करने योग्य हो’ के लिए एक शब्द है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "क्षम्य",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "अक्षम",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "अजेय",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "अवश्य",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "क्षम्य का अर्थ है क्षमा किए जाने योग्य।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-100",
+      "question": "‘कान भरना’ मुहावरे का अर्थ क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "ध्यान से सुनना",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "चुगली करके भड़काना",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "रहस्य बताना",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "प्रशंसा करना",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "किसी के विरुद्ध दूसरे को भड़काने को ‘कान भरना’ कहते हैं।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-101",
+      "question": "‘कमर कसना’ का अर्थ क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "आराम करना",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "तैयार हो जाना",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "भाग जाना",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "हार मानना",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "किसी काम के लिए पूरी तैयारी करना ‘कमर कसना’ है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-102",
+      "question": "‘रंगे हाथ पकड़ा जाना’ का अर्थ क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "रंग लगना",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "अपराध करते समय पकड़ा जाना",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "इनाम मिलना",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "धोखा देना",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "गलत काम करते हुए पकड़े जाने को यह मुहावरा कहते हैं।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-103",
+      "question": "‘सिर आँखों पर’ का अर्थ क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "सिर में दर्द",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "आदरपूर्वक स्वीकार करना",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "गुस्सा करना",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "मना करना",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "किसी बात को सम्मान से स्वीकार करना इसका अर्थ है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-104",
+      "question": "‘एक और एक ग्यारह होना’ का अर्थ क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "गलत गणित",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "एकता में शक्ति होना",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "अलग रहना",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "गिनती भूलना",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "मिलकर काम करने से शक्ति बढ़ती है—यह इसका भाव है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-105",
+      "question": "हिंदी साहित्य के आदिकाल को अन्य किस नाम से जाना जाता है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "भक्तिकाल",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "वीरगाथा काल",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "रीतिकाल",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "आधुनिक काल",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "आचार्य रामचंद्र शुक्ल ने आदिकाल को वीरगाथा काल कहा।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-106",
+      "question": "भक्तिकाल की प्रमुख धाराएँ कौन-सी हैं?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "रीति और छायावाद",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "निर्गुण और सगुण",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "गद्य और नाटक",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "आदिकाल और आधुनिक",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "भक्तिकाल की दो प्रमुख धाराएँ निर्गुण और सगुण हैं।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-107",
+      "question": "छायावाद के चार प्रमुख स्तंभों में कौन शामिल हैं?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "प्रसाद, पंत, निराला, महादेवी",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "प्रेमचंद, रेणु, यशपाल, अज्ञेय",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "कबीर, सूर, तुलसी, जायसी",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "दिनकर, बच्चन, गुप्त, भारतेन्दु",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "छायावाद के चार प्रमुख कवि प्रसाद, पंत, निराला और महादेवी माने जाते हैं।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-108",
+      "question": "‘आधुनिक हिंदी साहित्य का जनक’ किसे कहा जाता है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "भारतेंदु हरिश्चंद्र",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "प्रेमचंद",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "कबीर",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "तुलसीदास",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "भारतेंदु हरिश्चंद्र को आधुनिक हिंदी साहित्य का जनक कहा जाता है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-109",
+      "question": "कबीर किस भक्ति धारा के कवि हैं?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "सगुण रामभक्ति",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "सगुण कृष्णभक्ति",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "निर्गुण ज्ञानाश्रयी",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "रीतिकाल",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "C",
+      "explanation": "कबीर निर्गुण ज्ञानाश्रयी शाखा के प्रमुख संत कवि हैं।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-110",
+      "question": "सूरदास किस भक्ति धारा से संबंधित हैं?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "निर्गुण",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "सगुण कृष्णभक्ति",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "रामभक्ति",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "सूफी",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "सूरदास कृष्णभक्ति शाखा के प्रमुख कवि हैं।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-111",
+      "question": "तुलसीदास किस भक्ति धारा के प्रमुख कवि हैं?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "रामभक्ति",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "कृष्णभक्ति",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "निर्गुण",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "सूफी",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "तुलसीदास सगुण रामभक्ति शाखा के प्रमुख कवि हैं।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-112",
+      "question": "‘पद्मावत’ के रचयिता कौन हैं?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "मलिक मुहम्मद जायसी",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "कबीर",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "सूरदास",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "तुलसीदास",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "‘पद्मावत’ सूफी कवि मलिक मुहम्मद जायसी की रचना है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-113",
+      "question": "‘बिहारी सतसई’ के रचयिता कौन हैं?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "बिहारीलाल",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "केशवदास",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "भूषण",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "मतिराम",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "‘बिहारी सतसई’ बिहारीलाल की प्रसिद्ध रचना है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-114",
+      "question": "रीतिकाल में किस काव्य प्रवृत्ति की प्रधानता रही?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "वीरगाथा",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "श्रृंगार",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "रहस्यवाद",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "प्रगतिवाद",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "रीतिकालीन काव्य में श्रृंगार रस और अलंकारिकता की प्रधानता रही।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-115",
+      "question": "‘गोदान’ का मुख्य पात्र कौन है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "होरी",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "गोबर",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "रायसाहब",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "मेहता",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "‘गोदान’ का केंद्रीय पात्र किसान होरी है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-116",
+      "question": "‘ईदगाह’ कहानी का प्रमुख बाल पात्र कौन है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "हामिद",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "अमर",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "गोबर",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "जुम्मन",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "‘ईदगाह’ कहानी का प्रमुख बाल पात्र हामिद है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-117",
+      "question": "‘उसने कहा था’ कहानी के लेखक कौन हैं?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "चंद्रधर शर्मा गुलेरी",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "प्रेमचंद",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "जयशंकर प्रसाद",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "जैनेंद्र कुमार",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "‘उसने कहा था’ चंद्रधर शर्मा गुलेरी की प्रसिद्ध कहानी है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-118",
+      "question": "‘आषाढ़ का एक दिन’ नाटक के लेखक कौन हैं?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "मोहन राकेश",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "भारतेंदु",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "धर्मवीर भारती",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "लक्ष्मीनारायण लाल",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "‘आषाढ़ का एक दिन’ मोहन राकेश का प्रसिद्ध नाटक है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-119",
+      "question": "‘गुनाहों का देवता’ उपन्यास किसने लिखा?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "धर्मवीर भारती",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "अज्ञेय",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "यशपाल",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "रेणु",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "‘गुनाहों का देवता’ धर्मवीर भारती का उपन्यास है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-120",
+      "question": "‘तमस’ उपन्यास के लेखक कौन हैं?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "भीष्म साहनी",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "कमलेश्वर",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "यशपाल",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "अमृतलाल नागर",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "‘तमस’ भीष्म साहनी का प्रसिद्ध उपन्यास है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-121",
+      "question": "‘शेखर: एक जीवनी’ के लेखक कौन हैं?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "अज्ञेय",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "जैनेंद्र कुमार",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "इलाचंद्र जोशी",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "मोहन राकेश",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "‘शेखर: एक जीवनी’ सच्चिदानंद हीरानंद वात्स्यायन ‘अज्ञेय’ की रचना है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-122",
+      "question": "‘अज्ञेय’ का पूरा नाम क्या था?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "सच्चिदानंद हीरानंद वात्स्यायन",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "रामधारी सिंह दिनकर",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "हरिवंश राय बच्चन",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "सूर्यकांत त्रिपाठी",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "अज्ञेय का पूरा नाम सच्चिदानंद हीरानंद वात्स्यायन था।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-123",
+      "question": "‘निराला’ का पूरा नाम क्या था?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "सूर्यकांत त्रिपाठी",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "सच्चिदानंद वात्स्यायन",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "शिवमंगल सिंह",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "रामकुमार वर्मा",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "निराला का पूरा नाम सूर्यकांत त्रिपाठी निराला था।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-124",
+      "question": "‘दिनकर’ का पूरा नाम क्या था?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "रामधारी सिंह दिनकर",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "मैथिलीशरण गुप्त",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "माखनलाल चतुर्वेदी",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "बालकृष्ण शर्मा नवीन",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "दिनकर का पूरा नाम रामधारी सिंह दिनकर था।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-125",
+      "question": "‘महादेवी वर्मा’ किस युग की प्रमुख कवयित्री हैं?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "भारतेंदु युग",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "द्विवेदी युग",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "छायावाद",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "रीतिकाल",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "C",
+      "explanation": "महादेवी वर्मा छायावाद की प्रमुख कवयित्री हैं।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-126",
+      "question": "‘पंत’ का पूरा नाम क्या था?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "सुमित्रानंदन पंत",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "मैथिलीशरण पंत",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "गोपाल सिंह पंत",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "रामनरेश पंत",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "पंत का पूरा नाम सुमित्रानंदन पंत था।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-127",
+      "question": "‘साकेत’ के रचयिता कौन हैं?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "मैथिलीशरण गुप्त",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "जयशंकर प्रसाद",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "दिनकर",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "निराला",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "‘साकेत’ मैथिलीशरण गुप्त का प्रसिद्ध महाकाव्य है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-128",
+      "question": "‘कुरुक्षेत्र’ काव्य के रचयिता कौन हैं?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "रामधारी सिंह दिनकर",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "हरिवंश राय बच्चन",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "सुमित्रानंदन पंत",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "निराला",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "‘कुरुक्षेत्र’ दिनकर की प्रसिद्ध काव्य-कृति है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-129",
+      "question": "‘अश्रु’ का अर्थ क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "आँसू",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "हँसी",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "क्रोध",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "नींद",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "‘अश्रु’ का अर्थ आँसू है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-130",
+      "question": "‘अनुज’ का अर्थ क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "बड़ा भाई",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "छोटा भाई",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "मित्र",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "पिता",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "अनुज का अर्थ छोटा भाई होता है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-131",
+      "question": "‘अग्रज’ का अर्थ क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "छोटा भाई",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "बड़ा भाई",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "पुत्र",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "मित्र",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "अग्रज का अर्थ बड़ा भाई होता है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-132",
+      "question": "‘निशाचर’ का अर्थ क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "दिन में चलने वाला",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "रात में विचरण करने वाला",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "जल में रहने वाला",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "आकाश में उड़ने वाला",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "निशाचर का अर्थ रात में विचरण करने वाला है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-133",
+      "question": "‘जलज’ का शाब्दिक अर्थ क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "जल में जन्मा",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "जंगल में जन्मा",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "आकाश में जन्मा",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "पहाड़ में जन्मा",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "जलज का अर्थ जल में उत्पन्न होने वाला; सामान्यतः कमल।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-134",
+      "question": "‘पंकज’ का अर्थ क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "कीचड़ में जन्मा",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "पत्थर में जन्मा",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "आकाश में जन्मा",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "वन में जन्मा",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "पंकज का अर्थ कीचड़ में उत्पन्न होने वाला, अर्थात कमल है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-135",
+      "question": "‘अल्प’ का विलोम क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "कम",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "अधिक",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "सूक्ष्म",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "न्यून",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "अधिक, अल्प का विलोम है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-136",
+      "question": "‘कठोर’ का विलोम क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "सख्त",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "कोमल",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "निर्दयी",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "कड़ा",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "कोमल, कठोर का विलोम है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-137",
+      "question": "‘प्राचीन’ का विलोम क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "पुराना",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "नवीन",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "सनातन",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "पुरातन",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "नवीन, प्राचीन का विलोम है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-138",
+      "question": "‘मित्र’ का विलोम क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "सखा",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "सहचर",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "शत्रु",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "बंधु",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "C",
+      "explanation": "शत्रु, मित्र का विलोम है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-139",
+      "question": "‘निर्मल’ का अर्थ क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "गंदा",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "स्वच्छ",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "कठोर",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "अंधकारमय",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "निर्मल का अर्थ स्वच्छ या मलरहित है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-140",
+      "question": "‘विपत्ति’ का पर्यायवाची क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "संकट",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "संपत्ति",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "सुख",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "उत्सव",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "संकट, विपत्ति का पर्यायवाची है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-141",
+      "question": "‘साहस’ का पर्यायवाची क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "भय",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "हिम्मत",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "दुःख",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "आलस्य",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "हिम्मत, साहस का समानार्थी है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-142",
+      "question": "‘प्रसन्न’ का विलोम क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "खुश",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "आनंदित",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "उदास",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "मुदित",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "C",
+      "explanation": "उदास, प्रसन्न का विलोम है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-143",
+      "question": "‘विनम्र’ का विलोम क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "नम्र",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "अहंकारी",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "शिष्ट",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "सभ्य",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "अहंकारी, विनम्र का विलोम है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-144",
+      "question": "‘कर्मठ’ का अर्थ क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "आलसी",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "परिश्रमी",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "डरपोक",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "क्रोधित",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "कर्मठ का अर्थ मेहनती या परिश्रमी है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-145",
+      "question": "‘दुर्लभ’ का विलोम क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "कठिन",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "सुलभ",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "अनमोल",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "दुर्गम",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "सुलभ, दुर्लभ का विलोम है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-146",
+      "question": "‘अभिनव’ का अर्थ क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "पुराना",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "नवीन",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "कठिन",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "सामान्य",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "अभिनव का अर्थ नया या नवीन है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-147",
+      "question": "‘समुद्र’ का पर्यायवाची क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "सागर",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "सरिता",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "सरोवर",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "कूप",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "सागर समुद्र का पर्यायवाची है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-148",
+      "question": "‘वन’ का पर्यायवाची क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "अरण्य",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "नगर",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "ग्राम",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "आलय",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "अरण्य वन का पर्यायवाची है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-149",
+      "question": "‘पर्वत’ का पर्यायवाची क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "गिरि",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "सलिल",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "नभ",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "अनिल",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "गिरि पर्वत का पर्यायवाची है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-150",
+      "question": "‘बिजली’ का तत्सम शब्द क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "विद्युत",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "अग्नि",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "वायु",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "मेघ",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "विद्युत, बिजली का तत्सम शब्द है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-151",
+      "question": "‘साँप’ का तत्सम शब्द क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "सर्प",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "सिंह",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "श्वान",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "मृग",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "सर्प, साँप का तत्सम शब्द है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-152",
+      "question": "‘आँख’ का तत्सम शब्द क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "अक्षि",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "कर्ण",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "नासिका",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "मुख",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "अक्षि, आँख का तत्सम शब्द है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-153",
+      "question": "‘दाँत’ का तत्सम शब्द क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "दन्त",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "दंड",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "दंश",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "दर्प",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "दन्त, दाँत का तत्सम शब्द है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-154",
+      "question": "‘मुख’ का पर्यायवाची कौन-सा है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "वदन",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "चरण",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "कर",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "नयन",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "वदन मुख का पर्यायवाची है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-155",
+      "question": "‘नयन’ का अर्थ क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "कान",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "आँख",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "हाथ",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "पैर",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "नयन का अर्थ आँख है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-156",
+      "question": "‘चरण’ का अर्थ क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "हाथ",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "पैर",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "सिर",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "मुख",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "चरण का अर्थ पैर है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-157",
+      "question": "‘कर’ का एक अर्थ क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "हाथ",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "आँख",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "कान",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "नाक",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "‘कर’ का अर्थ हाथ भी होता है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-158",
+      "question": "‘कर्ण’ का अर्थ क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "आँख",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "कान",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "नाक",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "हाथ",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "कर्ण का अर्थ कान है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-159",
+      "question": "‘जो पहले कभी न हुआ हो’ के लिए एक शब्द है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "अभूतपूर्व",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "अदृश्य",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "अज्ञात",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "अमर",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "अभूतपूर्व का अर्थ है जो पहले कभी न हुआ हो।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-160",
+      "question": "‘जिसे जीता न जा सके’ के लिए एक शब्द है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "अजेय",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "अमर",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "अटल",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "अज्ञेय",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "अजेय का अर्थ है जिसे पराजित न किया जा सके।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-161",
+      "question": "‘जिसका वर्णन न किया जा सके’ के लिए एक शब्द है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "अवर्णनीय",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "अदृश्य",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "अश्रव्य",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "अज्ञात",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "अवर्णनीय का अर्थ है जिसका वर्णन संभव न हो।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-162",
+      "question": "‘जो सब जगह विद्यमान हो’ के लिए एक शब्द है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "सर्वव्यापी",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "सर्वज्ञ",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "सर्वशक्तिमान",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "सर्वप्रिय",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "सर्वव्यापी का अर्थ है जो सब जगह व्याप्त हो।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-163",
+      "question": "‘जो नष्ट न हो’ के लिए एक शब्द है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "अविनाशी",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "नश्वर",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "क्षणिक",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "अल्पायु",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "अविनाशी का अर्थ है जिसका विनाश न हो।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-164",
+      "question": "‘दूध का दूध, पानी का पानी’ का अर्थ क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "मिलावट करना",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "सही न्याय करना",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "झगड़ा करना",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "छिपाना",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "इसका अर्थ सत्य और असत्य को स्पष्ट कर देना या उचित न्याय करना है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-165",
+      "question": "‘ऊँची दुकान फीका पकवान’ का अर्थ क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "दिखावा अधिक, गुण कम",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "बहुत लाभ",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "अच्छा भोजन",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "बड़ी सफलता",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "इस कहावत का अर्थ है बाहरी दिखावा बड़ा, पर वास्तविक गुणवत्ता कम।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-166",
+      "question": "‘नाच न जाने आँगन टेढ़ा’ का अर्थ क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "नृत्य करना",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "अपनी कमी का दोष दूसरों पर डालना",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "घर बनाना",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "खुश होना",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "अपनी अयोग्यता का दोष परिस्थिति या दूसरों पर डालना इसका अर्थ है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-167",
+      "question": "‘एक अनार सौ बीमार’ का अर्थ क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "फल खाना",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "वस्तु कम, चाहने वाले अधिक",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "बीमारी फैलना",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "एकता होना",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "जब चाहने वाले अधिक और उपलब्ध वस्तु कम हो, तब यह कहावत कही जाती है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-168",
+      "question": "‘घर का भेदी लंका ढाए’ का अर्थ क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "घर बनाना",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "अपना व्यक्ति ही नुकसान पहुँचा सकता है",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "यात्रा करना",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "मित्रता करना",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "अंदर का व्यक्ति रहस्य बताकर बड़ा नुकसान कर सकता है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-169",
+      "question": "‘जैसी करनी वैसी भरनी’ का अर्थ क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "जैसा काम, वैसा परिणाम",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "दूसरों की नकल",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "मेहनत छोड़ना",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "भाग्य बदलना",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "मनुष्य को अपने कर्मों के अनुसार फल मिलता है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-170",
+      "question": "‘बूँद-बूँद से सागर भरता है’ का अर्थ क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "वर्षा होना",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "थोड़े-थोड़े संचय से बड़ी मात्रा बनती है",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "समुद्र सूखना",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "जल व्यर्थ करना",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "छोटे-छोटे प्रयास या बचत मिलकर बड़ा परिणाम देते हैं।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-171",
+      "question": "‘जहाँ चाह वहाँ राह’ का अर्थ क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "रास्ता बंद होना",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "दृढ़ इच्छा से उपाय मिल जाता है",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "यात्रा करना",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "इच्छा छोड़ना",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "दृढ़ संकल्प होने पर रास्ता निकल आता है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-172",
+      "question": "‘अधजल गगरी छलकत जाए’ का अर्थ क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "पानी भरना",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "कम ज्ञान वाला अधिक दिखावा करता है",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "घड़ा टूटना",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "विनम्र होना",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "अल्पज्ञ व्यक्ति अक्सर अधिक दिखावा करता है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-173",
+      "question": "‘दूर के ढोल सुहावने’ का अर्थ क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "संगीत अच्छा होना",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "दूर की चीजें आकर्षक लगती हैं",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "ढोल बजाना",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "यात्रा करना",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "दूर से कोई चीज जितनी अच्छी दिखती है, पास जाकर वैसी न भी हो।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-174",
+      "question": "‘सत्य’ का विलोम क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "तथ्य",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "असत्य",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "न्याय",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "धर्म",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "असत्य, सत्य का विलोम है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-175",
+      "question": "‘आशा’ का विलोम क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "विश्वास",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "निराशा",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "उम्मीद",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "इच्छा",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "निराशा, आशा का विलोम है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-176",
+      "question": "‘आदर’ का विलोम क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "सम्मान",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "अनादर",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "सत्कार",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "श्रद्धा",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "अनादर, आदर का विलोम है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-177",
+      "question": "‘उदार’ का विलोम क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "दयालु",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "कृपण",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "सज्जन",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "सहृदय",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "कृपण का अर्थ कंजूस है; यह उदार का विलोम है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-178",
+      "question": "‘सफल’ का विलोम क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "विजयी",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "असफल",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "कामयाब",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "उत्तीर्ण",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "असफल, सफल का विलोम है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-179",
+      "question": "‘प्रवेश’ का विलोम क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "आगमन",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "निकास",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "आवागमन",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "आगत",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "निकास, प्रवेश का विलोम है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-180",
+      "question": "‘उपकार’ का विलोम क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "सहायता",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "अपकार",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "कल्याण",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "हित",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "अपकार, उपकार का विलोम है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-181",
+      "question": "‘स्थिर’ का विलोम क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "अचल",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "अस्थिर",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "दृढ़",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "निश्चित",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "अस्थिर, स्थिर का विलोम है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-182",
+      "question": "‘आदि’ का विलोम क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "प्रारंभ",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "अंत",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "मूल",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "शुरुआत",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "अंत, आदि का विलोम है।",
+      "explanation_en": ""
+    },
+    {
+      "id": "HIN12-183",
+      "question": "‘उदय’ का विलोम क्या है?",
+      "question_en": "",
+      "options": [
+        {
+          "id": "A",
+          "text": "प्रकाश",
+          "text_en": ""
+        },
+        {
+          "id": "B",
+          "text": "अस्त",
+          "text_en": ""
+        },
+        {
+          "id": "C",
+          "text": "उन्नति",
+          "text_en": ""
+        },
+        {
+          "id": "D",
+          "text": "आरंभ",
+          "text_en": ""
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "अस्त, उदय का विलोम है।",
+      "explanation_en": ""
+    }
+  ]
+}
