@@ -1,0 +1,3138 @@
+{
+  "app_name": "BSEB STUDY HUB",
+  "language": [
+    "Hindi",
+    "English"
+  ],
+  "description": "Class 12 Arts MCQ practice question bank",
+  "subjects": {
+    "English": [
+      {
+        "id": "english_002",
+        "question": "Who is the author of 'The Last Lesson'?",
+        "options": [
+          "Alphonse Daudet",
+          "R.K. Narayan",
+          "Mulk Raj Anand",
+          "Khushwant Singh"
+        ],
+        "answer_index": 0,
+        "answer": "Alphonse Daudet"
+      },
+      {
+        "id": "english_003",
+        "question": "Who wrote 'Lost Spring'?",
+        "options": [
+          "Anees Jung",
+          "A.P.J. Abdul Kalam",
+          "Ruskin Bond",
+          "Nissim Ezekiel"
+        ],
+        "answer_index": 0,
+        "answer": "Anees Jung"
+      },
+      {
+        "id": "english_004",
+        "question": "Who is the poet of 'My Mother at Sixty-Six'?",
+        "options": [
+          "Kamala Das",
+          "Sarojini Naidu",
+          "Toru Dutt",
+          "Maya Angelou"
+        ],
+        "answer_index": 0,
+        "answer": "Kamala Das"
+      },
+      {
+        "id": "english_005",
+        "question": "Who wrote 'Deep Water'?",
+        "options": [
+          "William Douglas",
+          "Stephen Leacock",
+          "G.B. Shaw",
+          "John Keats"
+        ],
+        "answer_index": 0,
+        "answer": "William Douglas"
+      },
+      {
+        "id": "english_006",
+        "question": "Who wrote 'The Rattrap'?",
+        "options": [
+          "Selma Lagerlöf",
+          "Pearl S. Buck",
+          "Jane Austen",
+          "Virginia Woolf"
+        ],
+        "answer_index": 0,
+        "answer": "Selma Lagerlöf"
+      },
+      {
+        "id": "english_007",
+        "question": "What is the opposite of 'ancient'?",
+        "options": [
+          "Modern",
+          "Old",
+          "Historic",
+          "Past"
+        ],
+        "answer_index": 0,
+        "answer": "Modern"
+      },
+      {
+        "id": "english_008",
+        "question": "Choose the synonym of 'brave'.",
+        "options": [
+          "Courageous",
+          "Cowardly",
+          "Weak",
+          "Timid"
+        ],
+        "answer_index": 0,
+        "answer": "Courageous"
+      },
+      {
+        "id": "english_009",
+        "question": "Choose the correct article: He is ___ honest man.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "no article"
+        ],
+        "answer_index": 1,
+        "answer": "an"
+      },
+      {
+        "id": "english_010",
+        "question": "Choose the correct plural of 'child'.",
+        "options": [
+          "Childs",
+          "Children",
+          "Childes",
+          "Childrens"
+        ],
+        "answer_index": 1,
+        "answer": "Children"
+      },
+      {
+        "id": "english_011",
+        "question": "What is the past tense of 'go'?",
+        "options": [
+          "Goed",
+          "Gone",
+          "Went",
+          "Going"
+        ],
+        "answer_index": 2,
+        "answer": "Went"
+      },
+      {
+        "id": "english_012",
+        "question": "Choose the correct spelling.",
+        "options": [
+          "Enviroment",
+          "Environment",
+          "Envirnoment",
+          "Environmant"
+        ],
+        "answer_index": 1,
+        "answer": "Environment"
+      },
+      {
+        "id": "english_013",
+        "question": "Fill in: She has lived here ___ 2020.",
+        "options": [
+          "for",
+          "since",
+          "from",
+          "by"
+        ],
+        "answer_index": 1,
+        "answer": "since"
+      },
+      {
+        "id": "english_014",
+        "question": "Choose the correct passive voice: They make cars here.",
+        "options": [
+          "Cars made here.",
+          "Cars are made here.",
+          "Cars were made here.",
+          "Cars are making here."
+        ],
+        "answer_index": 1,
+        "answer": "Cars are made here."
+      },
+      {
+        "id": "english_015",
+        "question": "Choose the correct reported speech: He said, 'I am tired.'",
+        "options": [
+          "He said that he is tired.",
+          "He said that he was tired.",
+          "He says he was tired.",
+          "He told I am tired."
+        ],
+        "answer_index": 1,
+        "answer": "He said that he was tired."
+      },
+      {
+        "id": "english_016",
+        "question": "Which word is a noun?",
+        "options": [
+          "Quickly",
+          "Beauty",
+          "Beautiful",
+          "Beautify"
+        ],
+        "answer_index": 1,
+        "answer": "Beauty"
+      },
+      {
+        "id": "english_017",
+        "question": "Which word is an adjective?",
+        "options": [
+          "Happiness",
+          "Carefully",
+          "Bright",
+          "Run"
+        ],
+        "answer_index": 2,
+        "answer": "Bright"
+      },
+      {
+        "id": "english_018",
+        "question": "Choose the correct preposition: The book is ___ the table.",
+        "options": [
+          "at",
+          "on",
+          "in",
+          "by"
+        ],
+        "answer_index": 1,
+        "answer": "on"
+      },
+      {
+        "id": "english_019",
+        "question": "What is the comparative form of 'good'?",
+        "options": [
+          "Gooder",
+          "More good",
+          "Better",
+          "Best"
+        ],
+        "answer_index": 2,
+        "answer": "Better"
+      },
+      {
+        "id": "english_020",
+        "question": "Choose the correct verb: Each of the boys ___ present.",
+        "options": [
+          "are",
+          "were",
+          "is",
+          "have"
+        ],
+        "answer_index": 2,
+        "answer": "is"
+      },
+      {
+        "id": "english_021",
+        "question": "What is the meaning of 'generous'?",
+        "options": [
+          "Willing to give",
+          "Very angry",
+          "Always late",
+          "Fearful"
+        ],
+        "answer_index": 0,
+        "answer": "Willing to give"
+      },
+      {
+        "id": "english_022",
+        "question": "Who wrote 'The Tiger King'?",
+        "options": [
+          "Kalki",
+          "B.R. Ambedkar",
+          "M.R. Anand",
+          "Anees Jung"
+        ],
+        "answer_index": 0,
+        "answer": "Kalki"
+      },
+      {
+        "id": "english_023",
+        "question": "Who wrote 'A Thing of Beauty'?",
+        "options": [
+          "John Keats",
+          "W.B. Yeats",
+          "Robert Frost",
+          "William Wordsworth"
+        ],
+        "answer_index": 0,
+        "answer": "John Keats"
+      },
+      {
+        "id": "english_024",
+        "question": "Which is an example of a metaphor?",
+        "options": [
+          "He is as brave as a lion.",
+          "Time is a thief.",
+          "The wind whispered softly.",
+          "Buzzing bees."
+        ],
+        "answer_index": 1,
+        "answer": "Time is a thief."
+      },
+      {
+        "id": "english_025",
+        "question": "Choose the correct conjunction: I was tired, ___ I continued working.",
+        "options": [
+          "because",
+          "but",
+          "or",
+          "unless"
+        ],
+        "answer_index": 1,
+        "answer": "but"
+      },
+      {
+        "id": "english_026",
+        "question": "What is the antonym of 'expand'?",
+        "options": [
+          "Increase",
+          "Enlarge",
+          "Contract",
+          "Extend"
+        ],
+        "answer_index": 2,
+        "answer": "Contract"
+      },
+      {
+        "id": "english_027",
+        "question": "Choose the correct form: They ___ playing now.",
+        "options": [
+          "is",
+          "are",
+          "was",
+          "be"
+        ],
+        "answer_index": 1,
+        "answer": "are"
+      },
+      {
+        "id": "english_028",
+        "question": "Choose the correct tense: I ___ my work yesterday.",
+        "options": [
+          "finish",
+          "finished",
+          "finishes",
+          "finishing"
+        ],
+        "answer_index": 1,
+        "answer": "finished"
+      },
+      {
+        "id": "english_029",
+        "question": "Which is a pronoun?",
+        "options": [
+          "He",
+          "Honest",
+          "Slowly",
+          "Write"
+        ],
+        "answer_index": 0,
+        "answer": "He"
+      },
+      {
+        "id": "english_030",
+        "question": "Which is an adverb?",
+        "options": [
+          "Quickly",
+          "Quick",
+          "Beauty",
+          "Kind"
+        ],
+        "answer_index": 0,
+        "answer": "Quickly"
+      },
+      {
+        "id": "english_031",
+        "question": "Choose the antonym of 'victory'.",
+        "options": [
+          "Defeat",
+          "Success",
+          "Triumph",
+          "Win"
+        ],
+        "answer_index": 0,
+        "answer": "Defeat"
+      },
+      {
+        "id": "english_032",
+        "question": "Choose the synonym of 'begin'.",
+        "options": [
+          "Start",
+          "Stop",
+          "End",
+          "Close"
+        ],
+        "answer_index": 0,
+        "answer": "Start"
+      },
+      {
+        "id": "english_033",
+        "question": "Fill in: Neither Ram nor Shyam ___ present.",
+        "options": [
+          "are",
+          "were",
+          "is",
+          "have"
+        ],
+        "answer_index": 2,
+        "answer": "is"
+      },
+      {
+        "id": "english_034",
+        "question": "Choose the correct question tag: You are ready, ___?",
+        "options": [
+          "are you",
+          "aren't you",
+          "do you",
+          "isn't it"
+        ],
+        "answer_index": 1,
+        "answer": "aren't you"
+      },
+      {
+        "id": "english_035",
+        "question": "What is the plural of 'mouse'?",
+        "options": [
+          "Mouses",
+          "Mice",
+          "Mousees",
+          "Mices"
+        ],
+        "answer_index": 1,
+        "answer": "Mice"
+      },
+      {
+        "id": "english_036",
+        "question": "Choose the correct preposition: She is good ___ mathematics.",
+        "options": [
+          "in",
+          "at",
+          "on",
+          "for"
+        ],
+        "answer_index": 1,
+        "answer": "at"
+      },
+      {
+        "id": "english_037",
+        "question": "Identify the conjunction.",
+        "options": [
+          "Although",
+          "Beautiful",
+          "Him",
+          "Slowly"
+        ],
+        "answer_index": 0,
+        "answer": "Although"
+      },
+      {
+        "id": "english_038",
+        "question": "Choose the correct degree: This is the ___ of the two.",
+        "options": [
+          "good",
+          "better",
+          "best",
+          "well"
+        ],
+        "answer_index": 1,
+        "answer": "better"
+      },
+      {
+        "id": "english_039",
+        "question": "Which is a proper noun?",
+        "options": [
+          "city",
+          "river",
+          "Ganga",
+          "mountain"
+        ],
+        "answer_index": 2,
+        "answer": "Ganga"
+      },
+      {
+        "id": "english_040",
+        "question": "Choose the correct spelling.",
+        "options": [
+          "Separate",
+          "Seperate",
+          "Seprate",
+          "Seperete"
+        ],
+        "answer_index": 0,
+        "answer": "Separate"
+      },
+      {
+        "id": "english_041",
+        "question": "The noun form of 'decide' is ___.",
+        "options": [
+          "Decision",
+          "Decisive",
+          "Decided",
+          "Deciding"
+        ],
+        "answer_index": 0,
+        "answer": "Decision"
+      },
+      {
+        "id": "english_042",
+        "question": "Choose the antonym of 'accept'.",
+        "options": [
+          "Reject",
+          "Receive",
+          "Agree",
+          "Admit"
+        ],
+        "answer_index": 0,
+        "answer": "Reject"
+      },
+      {
+        "id": "english_043",
+        "question": "Choose the synonym of 'silent'.",
+        "options": [
+          "Quiet",
+          "Noisy",
+          "Loud",
+          "Talkative"
+        ],
+        "answer_index": 0,
+        "answer": "Quiet"
+      },
+      {
+        "id": "english_044",
+        "question": "Choose the correct form: If I ___ rich, I would travel.",
+        "options": [
+          "am",
+          "were",
+          "was being",
+          "be"
+        ],
+        "answer_index": 1,
+        "answer": "were"
+      },
+      {
+        "id": "english_045",
+        "question": "Choose the correct passive: She wrote a letter.",
+        "options": [
+          "A letter was written by her.",
+          "A letter is written by her.",
+          "A letter has wrote by her.",
+          "A letter wrote by her."
+        ],
+        "answer_index": 0,
+        "answer": "A letter was written by her."
+      },
+      {
+        "id": "english_046",
+        "question": "Choose the correct indirect speech: She said, 'I can swim.'",
+        "options": [
+          "She said she could swim.",
+          "She said she can swim.",
+          "She says she could swim.",
+          "She told that I can swim."
+        ],
+        "answer_index": 0,
+        "answer": "She said she could swim."
+      },
+      {
+        "id": "english_047",
+        "question": "Which is an abstract noun?",
+        "options": [
+          "Honesty",
+          "Table",
+          "Delhi",
+          "Book"
+        ],
+        "answer_index": 0,
+        "answer": "Honesty"
+      },
+      {
+        "id": "english_048",
+        "question": "Which is a collective noun?",
+        "options": [
+          "Team",
+          "Boy",
+          "Water",
+          "Kindness"
+        ],
+        "answer_index": 0,
+        "answer": "Team"
+      },
+      {
+        "id": "english_049",
+        "question": "Choose the correct article: He studies at ___ university.",
+        "options": [
+          "a",
+          "an",
+          "the",
+          "no article"
+        ],
+        "answer_index": 0,
+        "answer": "a"
+      },
+      {
+        "id": "english_050",
+        "question": "Fill in: We have been waiting ___ two hours.",
+        "options": [
+          "since",
+          "for",
+          "from",
+          "at"
+        ],
+        "answer_index": 1,
+        "answer": "for"
+      },
+      {
+        "id": "english_051",
+        "question": "Choose the correct verb: The news ___ true.",
+        "options": [
+          "are",
+          "were",
+          "is",
+          "have"
+        ],
+        "answer_index": 2,
+        "answer": "is"
+      },
+      {
+        "id": "english_052",
+        "question": "What is the past participle of 'write'?",
+        "options": [
+          "Wrote",
+          "Written",
+          "Writing",
+          "Writes"
+        ],
+        "answer_index": 1,
+        "answer": "Written"
+      },
+      {
+        "id": "english_053",
+        "question": "Choose the correct spelling.",
+        "options": [
+          "Necessary",
+          "Neccessary",
+          "Necesary",
+          "Nessessary"
+        ],
+        "answer_index": 0,
+        "answer": "Necessary"
+      },
+      {
+        "id": "english_054",
+        "question": "Choose the antonym of 'optimistic'.",
+        "options": [
+          "Pessimistic",
+          "Hopeful",
+          "Positive",
+          "Confident"
+        ],
+        "answer_index": 0,
+        "answer": "Pessimistic"
+      },
+      {
+        "id": "english_055",
+        "question": "Choose the synonym of 'rapid'.",
+        "options": [
+          "Fast",
+          "Slow",
+          "Late",
+          "Weak"
+        ],
+        "answer_index": 0,
+        "answer": "Fast"
+      },
+      {
+        "id": "english_056",
+        "question": "Which sentence is interrogative?",
+        "options": [
+          "Where are you going?",
+          "I am going home.",
+          "Please sit down.",
+          "What a day!"
+        ],
+        "answer_index": 0,
+        "answer": "Where are you going?"
+      },
+      {
+        "id": "english_057",
+        "question": "Identify the preposition: The cat is under the chair.",
+        "options": [
+          "Cat",
+          "Under",
+          "Chair",
+          "The"
+        ],
+        "answer_index": 1,
+        "answer": "Under"
+      },
+      {
+        "id": "english_058",
+        "question": "Choose the correct conjunction: Study hard ___ you may pass.",
+        "options": [
+          "so that",
+          "although",
+          "unless",
+          "because"
+        ],
+        "answer_index": 0,
+        "answer": "so that"
+      },
+      {
+        "id": "english_059",
+        "question": "Choose the correct form: One of my friends ___ in Patna.",
+        "options": [
+          "live",
+          "lives",
+          "living",
+          "have lived"
+        ],
+        "answer_index": 1,
+        "answer": "lives"
+      },
+      {
+        "id": "english_060",
+        "question": "What is the plural of 'tooth'?",
+        "options": [
+          "Teeth",
+          "Tooths",
+          "Toothes",
+          "Toothes"
+        ],
+        "answer_index": 0,
+        "answer": "Teeth"
+      },
+      {
+        "id": "english_061",
+        "question": "Choose the correct comparative: This road is ___ than that one.",
+        "options": [
+          "wide",
+          "wider",
+          "widest",
+          "more widest"
+        ],
+        "answer_index": 1,
+        "answer": "wider"
+      },
+      {
+        "id": "english_062",
+        "question": "Who wrote 'The Enemy'?",
+        "options": [
+          "Pearl S. Buck",
+          "Anees Jung",
+          "Kalki",
+          "William Douglas"
+        ],
+        "answer_index": 0,
+        "answer": "Pearl S. Buck"
+      },
+      {
+        "id": "english_063",
+        "question": "Who wrote 'Should Wizard Hit Mommy?'?",
+        "options": [
+          "John Updike",
+          "Jack Finney",
+          "G.L. Fuentes",
+          "Susan Hill"
+        ],
+        "answer_index": 0,
+        "answer": "John Updike"
+      },
+      {
+        "id": "english_064",
+        "question": "Who wrote 'On the Face of It'?",
+        "options": [
+          "Susan Hill",
+          "John Keats",
+          "Pearl S. Buck",
+          "Anees Jung"
+        ],
+        "answer_index": 0,
+        "answer": "Susan Hill"
+      },
+      {
+        "id": "english_065",
+        "question": "Who wrote 'Aunt Jennifer's Tigers'?",
+        "options": [
+          "Adrienne Rich",
+          "Kamala Das",
+          "Robert Frost",
+          "John Keats"
+        ],
+        "answer_index": 0,
+        "answer": "Adrienne Rich"
+      },
+      {
+        "id": "english_066",
+        "question": "Who wrote 'Keeping Quiet'?",
+        "options": [
+          "Pablo Neruda",
+          "W.B. Yeats",
+          "John Keats",
+          "Robert Frost"
+        ],
+        "answer_index": 0,
+        "answer": "Pablo Neruda"
+      }
+    ],
+    "Hindi": [
+      {
+        "id": "hindi_002",
+        "question": "‘कामायनी’ के रचयिता कौन हैं?",
+        "options": [
+          "जयशंकर प्रसाद",
+          "सुमित्रानंदन पंत",
+          "महादेवी वर्मा",
+          "रामधारी सिंह दिनकर"
+        ],
+        "answer_index": 0,
+        "answer": "जयशंकर प्रसाद"
+      },
+      {
+        "id": "hindi_003",
+        "question": "‘गोदान’ उपन्यास के लेखक कौन हैं?",
+        "options": [
+          "प्रेमचंद",
+          "रेणु",
+          "यशपाल",
+          "अज्ञेय"
+        ],
+        "answer_index": 0,
+        "answer": "प्रेमचंद"
+      },
+      {
+        "id": "hindi_004",
+        "question": "‘मैला आँचल’ के लेखक कौन हैं?",
+        "options": [
+          "फणीश्वरनाथ रेणु",
+          "प्रेमचंद",
+          "नागार्जुन",
+          "जैनेन्द्र"
+        ],
+        "answer_index": 0,
+        "answer": "फणीश्वरनाथ रेणु"
+      },
+      {
+        "id": "hindi_005",
+        "question": "‘रश्मिरथी’ किसकी रचना है?",
+        "options": [
+          "दिनकर",
+          "निराला",
+          "प्रसाद",
+          "पंत"
+        ],
+        "answer_index": 0,
+        "answer": "दिनकर"
+      },
+      {
+        "id": "hindi_006",
+        "question": "छायावाद के प्रमुख कवि कौन हैं?",
+        "options": [
+          "जयशंकर प्रसाद",
+          "भारतेंदु",
+          "भूषण",
+          "कबीर"
+        ],
+        "answer_index": 0,
+        "answer": "जयशंकर प्रसाद"
+      },
+      {
+        "id": "hindi_007",
+        "question": "‘साकेत’ के रचयिता कौन हैं?",
+        "options": [
+          "मैथिलीशरण गुप्त",
+          "महादेवी वर्मा",
+          "निराला",
+          "दिनकर"
+        ],
+        "answer_index": 0,
+        "answer": "मैथिलीशरण गुप्त"
+      },
+      {
+        "id": "hindi_008",
+        "question": "‘आँसू’ काव्य के रचयिता कौन हैं?",
+        "options": [
+          "जयशंकर प्रसाद",
+          "निराला",
+          "पंत",
+          "दिनकर"
+        ],
+        "answer_index": 0,
+        "answer": "जयशंकर प्रसाद"
+      },
+      {
+        "id": "hindi_009",
+        "question": "‘सरोज स्मृति’ किसकी रचना है?",
+        "options": [
+          "सूर्यकांत त्रिपाठी निराला",
+          "प्रेमचंद",
+          "दिनकर",
+          "बच्चन"
+        ],
+        "answer_index": 0,
+        "answer": "सूर्यकांत त्रिपाठी निराला"
+      },
+      {
+        "id": "hindi_010",
+        "question": "‘मधुशाला’ के लेखक कौन हैं?",
+        "options": [
+          "हरिवंश राय बच्चन",
+          "दिनकर",
+          "प्रसाद",
+          "पंत"
+        ],
+        "answer_index": 0,
+        "answer": "हरिवंश राय बच्चन"
+      },
+      {
+        "id": "hindi_011",
+        "question": "‘पंच परमेश्वर’ कहानी के लेखक कौन हैं?",
+        "options": [
+          "प्रेमचंद",
+          "रेणु",
+          "मोहन राकेश",
+          "भीष्म साहनी"
+        ],
+        "answer_index": 0,
+        "answer": "प्रेमचंद"
+      },
+      {
+        "id": "hindi_012",
+        "question": "‘भारतेंदु’ का पूरा नाम क्या था?",
+        "options": [
+          "भारतेंदु हरिश्चंद्र",
+          "हरिश्चंद्र प्रसाद",
+          "बालकृष्ण भट्ट",
+          "प्रतापनारायण मिश्र"
+        ],
+        "answer_index": 0,
+        "answer": "भारतेंदु हरिश्चंद्र"
+      },
+      {
+        "id": "hindi_013",
+        "question": "हिंदी दिवस कब मनाया जाता है?",
+        "options": [
+          "14 सितंबर",
+          "15 अगस्त",
+          "26 जनवरी",
+          "2 अक्टूबर"
+        ],
+        "answer_index": 0,
+        "answer": "14 सितंबर"
+      },
+      {
+        "id": "hindi_014",
+        "question": "‘विद्यालय’ शब्द में कौन-सी संधि है?",
+        "options": [
+          "दीर्घ संधि",
+          "गुण संधि",
+          "वृद्धि संधि",
+          "यण संधि"
+        ],
+        "answer_index": 0,
+        "answer": "दीर्घ संधि"
+      },
+      {
+        "id": "hindi_015",
+        "question": "‘नीलकंठ’ में कौन-सा समास है?",
+        "options": [
+          "बहुव्रीहि",
+          "द्वंद्व",
+          "अव्ययीभाव",
+          "द्विगु"
+        ],
+        "answer_index": 0,
+        "answer": "बहुव्रीहि"
+      },
+      {
+        "id": "hindi_016",
+        "question": "‘अंधकार’ का विलोम क्या है?",
+        "options": [
+          "प्रकाश",
+          "रात्रि",
+          "छाया",
+          "तम"
+        ],
+        "answer_index": 0,
+        "answer": "प्रकाश"
+      },
+      {
+        "id": "hindi_017",
+        "question": "‘जल’ का पर्यायवाची क्या है?",
+        "options": [
+          "नीर",
+          "अनल",
+          "पवन",
+          "गगन"
+        ],
+        "answer_index": 0,
+        "answer": "नीर"
+      },
+      {
+        "id": "hindi_018",
+        "question": "‘आकाश’ का पर्यायवाची क्या है?",
+        "options": [
+          "नभ",
+          "धरा",
+          "सलिल",
+          "अनल"
+        ],
+        "answer_index": 0,
+        "answer": "नभ"
+      },
+      {
+        "id": "hindi_019",
+        "question": "‘जो पढ़ा-लिखा न हो’ के लिए एक शब्द है—",
+        "options": [
+          "निरक्षर",
+          "साक्षर",
+          "विद्वान",
+          "ज्ञानी"
+        ],
+        "answer_index": 0,
+        "answer": "निरक्षर"
+      },
+      {
+        "id": "hindi_020",
+        "question": "‘नाक कटना’ मुहावरे का अर्थ क्या है?",
+        "options": [
+          "अपमान होना",
+          "सम्मान होना",
+          "बीमार होना",
+          "डर जाना"
+        ],
+        "answer_index": 0,
+        "answer": "अपमान होना"
+      },
+      {
+        "id": "hindi_021",
+        "question": "‘दाँत खट्टे करना’ का अर्थ है—",
+        "options": [
+          "बुरी तरह हराना",
+          "मिठाई खाना",
+          "हँसना",
+          "चुप रहना"
+        ],
+        "answer_index": 0,
+        "answer": "बुरी तरह हराना"
+      },
+      {
+        "id": "hindi_022",
+        "question": "हिंदी भाषा की लिपि कौन-सी है?",
+        "options": [
+          "देवनागरी",
+          "रोमन",
+          "गुरुमुखी",
+          "उर्दू"
+        ],
+        "answer_index": 0,
+        "answer": "देवनागरी"
+      },
+      {
+        "id": "hindi_023",
+        "question": "संज्ञा किसे कहते हैं?",
+        "options": [
+          "नाम बताने वाले शब्द",
+          "काम बताने वाले शब्द",
+          "गुण बताने वाले शब्द",
+          "संबंध बताने वाले शब्द"
+        ],
+        "answer_index": 0,
+        "answer": "नाम बताने वाले शब्द"
+      },
+      {
+        "id": "hindi_024",
+        "question": "क्रिया किसका बोध कराती है?",
+        "options": [
+          "कार्य",
+          "नाम",
+          "गुण",
+          "संख्या"
+        ],
+        "answer_index": 0,
+        "answer": "कार्य"
+      },
+      {
+        "id": "hindi_025",
+        "question": "‘सुंदर’ का भाववाचक संज्ञा रूप क्या है?",
+        "options": [
+          "सुंदरता",
+          "सुंदरी",
+          "सुंदरतम",
+          "सुंदरपन"
+        ],
+        "answer_index": 0,
+        "answer": "सुंदरता"
+      },
+      {
+        "id": "hindi_026",
+        "question": "‘लड़का’ का स्त्रीलिंग क्या है?",
+        "options": [
+          "लड़की",
+          "लड़के",
+          "लड़कपन",
+          "लड़कों"
+        ],
+        "answer_index": 0,
+        "answer": "लड़की"
+      },
+      {
+        "id": "hindi_027",
+        "question": "‘दिन’ का विलोम शब्द क्या है?",
+        "options": [
+          "रात",
+          "सुबह",
+          "प्रकाश",
+          "दोपहर"
+        ],
+        "answer_index": 0,
+        "answer": "रात"
+      },
+      {
+        "id": "hindi_028",
+        "question": "‘पृथ्वी’ का पर्यायवाची है—",
+        "options": [
+          "धरा",
+          "अंबर",
+          "पवन",
+          "अग्नि"
+        ],
+        "answer_index": 0,
+        "answer": "धरा"
+      },
+      {
+        "id": "hindi_029",
+        "question": "‘जो कभी न मरे’ के लिए एक शब्द है—",
+        "options": [
+          "अमर",
+          "अजर",
+          "अज्ञानी",
+          "अल्पज्ञ"
+        ],
+        "answer_index": 0,
+        "answer": "अमर"
+      },
+      {
+        "id": "hindi_030",
+        "question": "‘हाथ-पाँव फूलना’ मुहावरे का अर्थ है—",
+        "options": [
+          "घबरा जाना",
+          "खुश होना",
+          "भाग जाना",
+          "सो जाना"
+        ],
+        "answer_index": 0,
+        "answer": "घबरा जाना"
+      },
+      {
+        "id": "hindi_031",
+        "question": "‘राजपुत्र’ में कौन-सा समास है?",
+        "options": [
+          "तत्पुरुष",
+          "द्वंद्व",
+          "बहुव्रीहि",
+          "अव्ययीभाव"
+        ],
+        "answer_index": 0,
+        "answer": "तत्पुरुष"
+      },
+      {
+        "id": "hindi_032",
+        "question": "‘महेश’ शब्द में कौन-सी संधि है?",
+        "options": [
+          "गुण",
+          "दीर्घ",
+          "वृद्धि",
+          "यण"
+        ],
+        "answer_index": 0,
+        "answer": "गुण"
+      },
+      {
+        "id": "hindi_033",
+        "question": "‘लाभ’ का विलोम है—",
+        "options": [
+          "हानि",
+          "धन",
+          "आय",
+          "वृद्धि"
+        ],
+        "answer_index": 0,
+        "answer": "हानि"
+      },
+      {
+        "id": "hindi_034",
+        "question": "‘कमल’ का पर्यायवाची है—",
+        "options": [
+          "पंकज",
+          "पर्वत",
+          "सागर",
+          "बादल"
+        ],
+        "answer_index": 0,
+        "answer": "पंकज"
+      },
+      {
+        "id": "hindi_035",
+        "question": "‘आँखों का तारा’ का अर्थ है—",
+        "options": [
+          "बहुत प्यारा",
+          "बहुत दूर",
+          "बहुत क्रोधित",
+          "बहुत कमजोर"
+        ],
+        "answer_index": 0,
+        "answer": "बहुत प्यारा"
+      },
+      {
+        "id": "hindi_036",
+        "question": "‘जो सब कुछ जानता हो’—",
+        "options": [
+          "सर्वज्ञ",
+          "अज्ञ",
+          "निरक्षर",
+          "अल्पज्ञ"
+        ],
+        "answer_index": 0,
+        "answer": "सर्वज्ञ"
+      },
+      {
+        "id": "hindi_037",
+        "question": "‘मीठा’ का विलोम है—",
+        "options": [
+          "कड़वा",
+          "नमकीन",
+          "खट्टा",
+          "तीखा"
+        ],
+        "answer_index": 0,
+        "answer": "कड़वा"
+      },
+      {
+        "id": "hindi_038",
+        "question": "‘पुस्तक’ का बहुवचन है—",
+        "options": [
+          "पुस्तकें",
+          "पुस्तकों",
+          "पुस्तका",
+          "पुस्तके"
+        ],
+        "answer_index": 0,
+        "answer": "पुस्तकें"
+      },
+      {
+        "id": "hindi_039",
+        "question": "‘गाय’ का पुल्लिंग है—",
+        "options": [
+          "बैल",
+          "घोड़ा",
+          "बकरा",
+          "साँड़"
+        ],
+        "answer_index": 0,
+        "answer": "बैल"
+      },
+      {
+        "id": "hindi_040",
+        "question": "‘वह विद्यालय जाता है।’ वाक्य में सर्वनाम है—",
+        "options": [
+          "वह",
+          "विद्यालय",
+          "जाता",
+          "है"
+        ],
+        "answer_index": 0,
+        "answer": "वह"
+      },
+      {
+        "id": "hindi_041",
+        "question": "‘धीरे-धीरे’ कौन-सा शब्द-भेद है?",
+        "options": [
+          "क्रिया-विशेषण",
+          "संज्ञा",
+          "सर्वनाम",
+          "विशेषण"
+        ],
+        "answer_index": 0,
+        "answer": "क्रिया-विशेषण"
+      },
+      {
+        "id": "hindi_042",
+        "question": "‘उत्थान’ का विलोम है—",
+        "options": [
+          "पतन",
+          "विकास",
+          "उन्नति",
+          "प्रगति"
+        ],
+        "answer_index": 0,
+        "answer": "पतन"
+      },
+      {
+        "id": "hindi_043",
+        "question": "‘निर्मल’ का पर्यायवाची है—",
+        "options": [
+          "स्वच्छ",
+          "मलिन",
+          "कठोर",
+          "कुटिल"
+        ],
+        "answer_index": 0,
+        "answer": "स्वच्छ"
+      },
+      {
+        "id": "hindi_044",
+        "question": "‘कठिन’ का विलोम है—",
+        "options": [
+          "सरल",
+          "कठोर",
+          "दुष्कर",
+          "जटिल"
+        ],
+        "answer_index": 0,
+        "answer": "सरल"
+      },
+      {
+        "id": "hindi_045",
+        "question": "‘जो दूसरों का भला करे’—",
+        "options": [
+          "परोपकारी",
+          "स्वार्थी",
+          "कृतघ्न",
+          "निष्ठुर"
+        ],
+        "answer_index": 0,
+        "answer": "परोपकारी"
+      },
+      {
+        "id": "hindi_046",
+        "question": "‘आग में घी डालना’ का अर्थ है—",
+        "options": [
+          "क्रोध बढ़ाना",
+          "शांत करना",
+          "मदद करना",
+          "भाग जाना"
+        ],
+        "answer_index": 0,
+        "answer": "क्रोध बढ़ाना"
+      },
+      {
+        "id": "hindi_047",
+        "question": "‘चार चाँद लगाना’ का अर्थ है—",
+        "options": [
+          "शोभा बढ़ाना",
+          "नुकसान करना",
+          "डराना",
+          "अपमान करना"
+        ],
+        "answer_index": 0,
+        "answer": "शोभा बढ़ाना"
+      },
+      {
+        "id": "hindi_048",
+        "question": "‘यथाशक्ति’ में कौन-सा समास है?",
+        "options": [
+          "अव्ययीभाव",
+          "द्वंद्व",
+          "तत्पुरुष",
+          "बहुव्रीहि"
+        ],
+        "answer_index": 0,
+        "answer": "अव्ययीभाव"
+      },
+      {
+        "id": "hindi_049",
+        "question": "‘माता-पिता’ में कौन-सा समास है?",
+        "options": [
+          "द्वंद्व",
+          "द्विगु",
+          "कर्मधारय",
+          "बहुव्रीहि"
+        ],
+        "answer_index": 0,
+        "answer": "द्वंद्व"
+      },
+      {
+        "id": "hindi_050",
+        "question": "‘दशानन’ में कौन-सा समास है?",
+        "options": [
+          "बहुव्रीहि",
+          "द्वंद्व",
+          "अव्ययीभाव",
+          "तत्पुरुष"
+        ],
+        "answer_index": 0,
+        "answer": "बहुव्रीहि"
+      },
+      {
+        "id": "hindi_051",
+        "question": "‘हिमालय’ शब्द का सही संधि-विच्छेद है—",
+        "options": [
+          "हिम + आलय",
+          "हिमा + लय",
+          "हि + मालय",
+          "हिम + लय"
+        ],
+        "answer_index": 0,
+        "answer": "हिम + आलय"
+      },
+      {
+        "id": "hindi_052",
+        "question": "‘विद्यालय’ का संधि-विच्छेद है—",
+        "options": [
+          "विद्या + आलय",
+          "विद् + यालय",
+          "वि + द्यालय",
+          "विद्या + लय"
+        ],
+        "answer_index": 0,
+        "answer": "विद्या + आलय"
+      },
+      {
+        "id": "hindi_053",
+        "question": "‘अत्याचार’ में उपसर्ग कौन-सा है?",
+        "options": [
+          "अति",
+          "आचार",
+          "अत्य",
+          "चार"
+        ],
+        "answer_index": 0,
+        "answer": "अति"
+      },
+      {
+        "id": "hindi_054",
+        "question": "‘मानवता’ में प्रत्यय कौन-सा है?",
+        "options": [
+          "ता",
+          "मानव",
+          "वता",
+          "अता"
+        ],
+        "answer_index": 0,
+        "answer": "ता"
+      },
+      {
+        "id": "hindi_055",
+        "question": "‘कवि’ का स्त्रीलिंग है—",
+        "options": [
+          "कवयित्री",
+          "कविनी",
+          "कविका",
+          "कवित्री"
+        ],
+        "answer_index": 0,
+        "answer": "कवयित्री"
+      },
+      {
+        "id": "hindi_056",
+        "question": "‘सेवक’ का स्त्रीलिंग है—",
+        "options": [
+          "सेविका",
+          "सेवकी",
+          "सेवकनी",
+          "सेविकाा"
+        ],
+        "answer_index": 0,
+        "answer": "सेविका"
+      },
+      {
+        "id": "hindi_057",
+        "question": "‘मैंने खाना खाया।’ कौन-सा काल है?",
+        "options": [
+          "भूतकाल",
+          "वर्तमानकाल",
+          "भविष्यत्काल",
+          "संदेह"
+        ],
+        "answer_index": 0,
+        "answer": "भूतकाल"
+      },
+      {
+        "id": "hindi_058",
+        "question": "‘वह कल आएगा।’ कौन-सा काल है?",
+        "options": [
+          "भविष्यत्काल",
+          "भूतकाल",
+          "वर्तमानकाल",
+          "अपूर्ण भूत"
+        ],
+        "answer_index": 0,
+        "answer": "भविष्यत्काल"
+      },
+      {
+        "id": "hindi_059",
+        "question": "‘राम पत्र लिखता है।’ वाक्य में क्रिया है—",
+        "options": [
+          "लिखता है",
+          "राम",
+          "पत्र",
+          "है"
+        ],
+        "answer_index": 0,
+        "answer": "लिखता है"
+      },
+      {
+        "id": "hindi_060",
+        "question": "‘बहुत सुंदर फूल’ में विशेषण है—",
+        "options": [
+          "सुंदर",
+          "फूल",
+          "बहुत",
+          "है"
+        ],
+        "answer_index": 0,
+        "answer": "सुंदर"
+      },
+      {
+        "id": "hindi_061",
+        "question": "‘वे बाजार गए।’ वाक्य में सर्वनाम है—",
+        "options": [
+          "वे",
+          "बाजार",
+          "गए",
+          "कोई नहीं"
+        ],
+        "answer_index": 0,
+        "answer": "वे"
+      },
+      {
+        "id": "hindi_062",
+        "question": "‘अल्प’ का विलोम है—",
+        "options": [
+          "अधिक",
+          "कम",
+          "थोड़ा",
+          "सूक्ष्म"
+        ],
+        "answer_index": 0,
+        "answer": "अधिक"
+      },
+      {
+        "id": "hindi_063",
+        "question": "‘सागर’ का पर्यायवाची है—",
+        "options": [
+          "समुद्र",
+          "पर्वत",
+          "वन",
+          "आकाश"
+        ],
+        "answer_index": 0,
+        "answer": "समुद्र"
+      },
+      {
+        "id": "hindi_064",
+        "question": "‘वायु’ का पर्यायवाची है—",
+        "options": [
+          "पवन",
+          "जल",
+          "अग्नि",
+          "धरती"
+        ],
+        "answer_index": 0,
+        "answer": "पवन"
+      },
+      {
+        "id": "hindi_065",
+        "question": "‘ईमानदार’ का विलोम है—",
+        "options": [
+          "बेईमान",
+          "सच्चा",
+          "निष्ठावान",
+          "विश्वासी"
+        ],
+        "answer_index": 0,
+        "answer": "बेईमान"
+      },
+      {
+        "id": "hindi_066",
+        "question": "‘कान भरना’ मुहावरे का अर्थ है—",
+        "options": [
+          "चुगली करके भड़काना",
+          "ध्यान से सुनना",
+          "मदद करना",
+          "डाँटना"
+        ],
+        "answer_index": 0,
+        "answer": "चुगली करके भड़काना"
+      }
+    ],
+    "Geography": [
+      {
+        "id": "geography_002",
+        "question": "पृथ्वी का वास्तविक आकार क्या कहलाता है?",
+        "options": [
+          "जिओइड",
+          "गोला",
+          "घन",
+          "दीर्घवृत्त"
+        ],
+        "answer_index": 0,
+        "answer": "जिओइड"
+      },
+      {
+        "id": "geography_003",
+        "question": "विश्व का सबसे बड़ा महासागर कौन-सा है?",
+        "options": [
+          "प्रशांत महासागर",
+          "अटलांटिक",
+          "हिंद महासागर",
+          "आर्कटिक"
+        ],
+        "answer_index": 0,
+        "answer": "प्रशांत महासागर"
+      },
+      {
+        "id": "geography_004",
+        "question": "भारत में सबसे लंबी नदी कौन-सी है?",
+        "options": [
+          "गंगा",
+          "गोदावरी",
+          "नर्मदा",
+          "कृष्णा"
+        ],
+        "answer_index": 0,
+        "answer": "गंगा"
+      },
+      {
+        "id": "geography_005",
+        "question": "भारत का मानक समय किस देशांतर पर आधारित है?",
+        "options": [
+          "82°30′ पूर्व",
+          "90° पूर्व",
+          "75° पूर्व",
+          "68° पूर्व"
+        ],
+        "answer_index": 0,
+        "answer": "82°30′ पूर्व"
+      },
+      {
+        "id": "geography_006",
+        "question": "काली मिट्टी किस फसल के लिए विशेष उपयुक्त है?",
+        "options": [
+          "कपास",
+          "चाय",
+          "जूट",
+          "गेहूँ"
+        ],
+        "answer_index": 0,
+        "answer": "कपास"
+      },
+      {
+        "id": "geography_007",
+        "question": "भारत में मानसून मुख्यतः किस दिशा से आता है?",
+        "options": [
+          "दक्षिण-पश्चिम",
+          "उत्तर-पूर्व",
+          "उत्तर-पश्चिम",
+          "दक्षिण-पूर्व"
+        ],
+        "answer_index": 0,
+        "answer": "दक्षिण-पश्चिम"
+      },
+      {
+        "id": "geography_008",
+        "question": "सुंदरवन डेल्टा किन नदियों से बना है?",
+        "options": [
+          "गंगा-ब्रह्मपुत्र",
+          "नर्मदा-ताप्ती",
+          "गोदावरी-कृष्णा",
+          "सिंधु-झेलम"
+        ],
+        "answer_index": 0,
+        "answer": "गंगा-ब्रह्मपुत्र"
+      },
+      {
+        "id": "geography_009",
+        "question": "विश्व की सबसे ऊँची पर्वत चोटी कौन-सी है?",
+        "options": [
+          "माउंट एवरेस्ट",
+          "K2",
+          "कंचनजंघा",
+          "मकालू"
+        ],
+        "answer_index": 0,
+        "answer": "माउंट एवरेस्ट"
+      },
+      {
+        "id": "geography_010",
+        "question": "भारत का सबसे बड़ा राज्य क्षेत्रफल के आधार पर कौन-सा है?",
+        "options": [
+          "राजस्थान",
+          "मध्य प्रदेश",
+          "महाराष्ट्र",
+          "उत्तर प्रदेश"
+        ],
+        "answer_index": 0,
+        "answer": "राजस्थान"
+      },
+      {
+        "id": "geography_011",
+        "question": "भारत में हरित क्रांति का मुख्य संबंध किससे है?",
+        "options": [
+          "खाद्यान्न उत्पादन",
+          "दुग्ध उत्पादन",
+          "मत्स्य उत्पादन",
+          "वन उत्पादन"
+        ],
+        "answer_index": 0,
+        "answer": "खाद्यान्न उत्पादन"
+      },
+      {
+        "id": "geography_012",
+        "question": "जनसंख्या घनत्व का अर्थ क्या है?",
+        "options": [
+          "प्रति इकाई क्षेत्र में जनसंख्या",
+          "कुल जन्म",
+          "कुल मृत्यु",
+          "प्रवास की दर"
+        ],
+        "answer_index": 0,
+        "answer": "प्रति इकाई क्षेत्र में जनसंख्या"
+      },
+      {
+        "id": "geography_013",
+        "question": "विश्व पर्यावरण दिवस कब मनाया जाता है?",
+        "options": [
+          "5 जून",
+          "22 अप्रैल",
+          "16 सितंबर",
+          "1 दिसंबर"
+        ],
+        "answer_index": 0,
+        "answer": "5 जून"
+      },
+      {
+        "id": "geography_014",
+        "question": "भारत में सबसे अधिक वर्षा वाला प्रसिद्ध स्थान कौन-सा है?",
+        "options": [
+          "मौसिनराम",
+          "जयपुर",
+          "लेह",
+          "भोपाल"
+        ],
+        "answer_index": 0,
+        "answer": "मौसिनराम"
+      },
+      {
+        "id": "geography_015",
+        "question": "भाखड़ा-नांगल बाँध किस नदी पर है?",
+        "options": [
+          "सतलुज",
+          "गंगा",
+          "महानदी",
+          "कावेरी"
+        ],
+        "answer_index": 0,
+        "answer": "सतलुज"
+      },
+      {
+        "id": "geography_016",
+        "question": "चिल्का झील किस राज्य में है?",
+        "options": [
+          "ओडिशा",
+          "बिहार",
+          "गुजरात",
+          "केरल"
+        ],
+        "answer_index": 0,
+        "answer": "ओडिशा"
+      },
+      {
+        "id": "geography_017",
+        "question": "लौह अयस्क किस प्रकार का संसाधन है?",
+        "options": [
+          "खनिज संसाधन",
+          "जैव संसाधन",
+          "मानव संसाधन",
+          "जल संसाधन"
+        ],
+        "answer_index": 0,
+        "answer": "खनिज संसाधन"
+      },
+      {
+        "id": "geography_018",
+        "question": "भारत का सबसे बड़ा मरुस्थल कौन-सा है?",
+        "options": [
+          "थार",
+          "सहारा",
+          "गोबी",
+          "कालाहारी"
+        ],
+        "answer_index": 0,
+        "answer": "थार"
+      },
+      {
+        "id": "geography_019",
+        "question": "किसे प्राथमिक आर्थिक क्रिया कहते हैं?",
+        "options": [
+          "कृषि",
+          "बैंकिंग",
+          "शिक्षण",
+          "परिवहन"
+        ],
+        "answer_index": 0,
+        "answer": "कृषि"
+      },
+      {
+        "id": "geography_020",
+        "question": "सड़क परिवहन किस क्षेत्र की गतिविधि है?",
+        "options": [
+          "तृतीयक",
+          "प्राथमिक",
+          "द्वितीयक",
+          "चतुर्थक"
+        ],
+        "answer_index": 0,
+        "answer": "तृतीयक"
+      },
+      {
+        "id": "geography_021",
+        "question": "भारत में चाय का प्रमुख उत्पादक राज्य कौन-सा है?",
+        "options": [
+          "असम",
+          "पंजाब",
+          "राजस्थान",
+          "हरियाणा"
+        ],
+        "answer_index": 0,
+        "answer": "असम"
+      },
+      {
+        "id": "geography_022",
+        "question": "नर्मदा नदी किस दिशा में बहती है?",
+        "options": [
+          "पश्चिम",
+          "पूर्व",
+          "उत्तर",
+          "दक्षिण"
+        ],
+        "answer_index": 0,
+        "answer": "पश्चिम"
+      },
+      {
+        "id": "geography_023",
+        "question": "विश्व का सबसे बड़ा महाद्वीप कौन-सा है?",
+        "options": [
+          "एशिया",
+          "अफ्रीका",
+          "यूरोप",
+          "ऑस्ट्रेलिया"
+        ],
+        "answer_index": 0,
+        "answer": "एशिया"
+      },
+      {
+        "id": "geography_024",
+        "question": "ओजोन परत मुख्यतः किस मंडल में पाई जाती है?",
+        "options": [
+          "समताप मंडल",
+          "क्षोभ मंडल",
+          "मध्यमंडल",
+          "तापमंडल"
+        ],
+        "answer_index": 0,
+        "answer": "समताप मंडल"
+      },
+      {
+        "id": "geography_025",
+        "question": "भारत का प्रमुख प्राकृतिक बंदरगाह कौन-सा है?",
+        "options": [
+          "मुंबई",
+          "कांडला",
+          "चेन्नई",
+          "पारादीप"
+        ],
+        "answer_index": 0,
+        "answer": "मुंबई"
+      },
+      {
+        "id": "geography_026",
+        "question": "जलोढ़ मिट्टी मुख्यतः कहाँ पाई जाती है?",
+        "options": [
+          "उत्तरी मैदान",
+          "दक्कन का पठार",
+          "थार मरुस्थल",
+          "पश्चिमी घाट"
+        ],
+        "answer_index": 0,
+        "answer": "उत्तरी मैदान"
+      },
+      {
+        "id": "geography_027",
+        "question": "पृथ्वी की सबसे बाहरी ठोस परत क्या है?",
+        "options": [
+          "भूपर्पटी",
+          "मैंटल",
+          "क्रोड",
+          "वायुमंडल"
+        ],
+        "answer_index": 0,
+        "answer": "भूपर्पटी"
+      },
+      {
+        "id": "geography_028",
+        "question": "वायुमंडल में सर्वाधिक मात्रा किस गैस की है?",
+        "options": [
+          "नाइट्रोजन",
+          "ऑक्सीजन",
+          "कार्बन डाइऑक्साइड",
+          "आर्गन"
+        ],
+        "answer_index": 0,
+        "answer": "नाइट्रोजन"
+      },
+      {
+        "id": "geography_029",
+        "question": "भूकंप की तीव्रता मापने का पारंपरिक पैमाना कौन-सा है?",
+        "options": [
+          "रिक्टर पैमाना",
+          "सेल्सियस",
+          "बारोमीटर",
+          "मीटर"
+        ],
+        "answer_index": 0,
+        "answer": "रिक्टर पैमाना"
+      },
+      {
+        "id": "geography_030",
+        "question": "ज्वार-भाटा मुख्यतः किसके गुरुत्वाकर्षण से प्रभावित होता है?",
+        "options": [
+          "चंद्रमा",
+          "मंगल",
+          "बुध",
+          "शुक्र"
+        ],
+        "answer_index": 0,
+        "answer": "चंद्रमा"
+      },
+      {
+        "id": "geography_031",
+        "question": "भारत का सबसे दक्षिणी मुख्यभूमि बिंदु कौन-सा है?",
+        "options": [
+          "कन्याकुमारी",
+          "इंदिरा पॉइंट",
+          "कोच्चि",
+          "रामेश्वरम"
+        ],
+        "answer_index": 0,
+        "answer": "कन्याकुमारी"
+      },
+      {
+        "id": "geography_032",
+        "question": "कौन-सी नदी अरब सागर में गिरती है?",
+        "options": [
+          "नर्मदा",
+          "गंगा",
+          "महानदी",
+          "गोदावरी"
+        ],
+        "answer_index": 0,
+        "answer": "नर्मदा"
+      },
+      {
+        "id": "geography_033",
+        "question": "किस प्रकार की वर्षा पर्वतीय अवरोध से होती है?",
+        "options": [
+          "पर्वतीय वर्षा",
+          "संवहनीय वर्षा",
+          "चक्रवाती वर्षा",
+          "अम्ल वर्षा"
+        ],
+        "answer_index": 0,
+        "answer": "पर्वतीय वर्षा"
+      },
+      {
+        "id": "geography_034",
+        "question": "मानचित्र में समान ऊँचाई वाले बिंदुओं को जोड़ने वाली रेखा क्या है?",
+        "options": [
+          "समोच्च रेखा",
+          "अक्षांश",
+          "देशांतर",
+          "समदाब रेखा"
+        ],
+        "answer_index": 0,
+        "answer": "समोच्च रेखा"
+      },
+      {
+        "id": "geography_035",
+        "question": "किसे नवीकरणीय ऊर्जा स्रोत माना जाता है?",
+        "options": [
+          "सौर ऊर्जा",
+          "कोयला",
+          "पेट्रोलियम",
+          "प्राकृतिक गैस"
+        ],
+        "answer_index": 0,
+        "answer": "सौर ऊर्जा"
+      },
+      {
+        "id": "geography_036",
+        "question": "भारत में गेहूँ मुख्यतः किस ऋतु की फसल है?",
+        "options": [
+          "रबी",
+          "खरीफ",
+          "जायद",
+          "बागानी"
+        ],
+        "answer_index": 0,
+        "answer": "रबी"
+      },
+      {
+        "id": "geography_037",
+        "question": "किस राज्य में काजीरंगा राष्ट्रीय उद्यान है?",
+        "options": [
+          "असम",
+          "बिहार",
+          "ओडिशा",
+          "गुजरात"
+        ],
+        "answer_index": 0,
+        "answer": "असम"
+      },
+      {
+        "id": "geography_038",
+        "question": "जनगणना का संबंध किससे है?",
+        "options": [
+          "जनसंख्या की गणना",
+          "वनों की गणना",
+          "वर्षा मापन",
+          "खनिज खोज"
+        ],
+        "answer_index": 0,
+        "answer": "जनसंख्या की गणना"
+      },
+      {
+        "id": "geography_039",
+        "question": "किसे मानव विकास का प्रमुख संकेतक माना जाता है?",
+        "options": [
+          "शिक्षा, स्वास्थ्य और आय",
+          "केवल क्षेत्रफल",
+          "केवल वर्षा",
+          "केवल निर्यात"
+        ],
+        "answer_index": 0,
+        "answer": "शिक्षा, स्वास्थ्य और आय"
+      },
+      {
+        "id": "geography_040",
+        "question": "भारत का प्रमुख कोयला क्षेत्र झरिया किस राज्य में है?",
+        "options": [
+          "झारखंड",
+          "बिहार",
+          "असम",
+          "पंजाब"
+        ],
+        "answer_index": 0,
+        "answer": "झारखंड"
+      },
+      {
+        "id": "geography_041",
+        "question": "कौन-सा परिवहन भारी माल के लिए उपयोगी है?",
+        "options": [
+          "जल परिवहन",
+          "हवाई परिवहन",
+          "साइकिल",
+          "पैदल"
+        ],
+        "answer_index": 0,
+        "answer": "जल परिवहन"
+      },
+      {
+        "id": "geography_042",
+        "question": "भूमध्य रेखा का अक्षांश कितना है?",
+        "options": [
+          "0°",
+          "23½° उत्तर",
+          "66½° दक्षिण",
+          "90°"
+        ],
+        "answer_index": 0,
+        "answer": "0°"
+      },
+      {
+        "id": "geography_043",
+        "question": "कर्क रेखा भारत के कितने राज्यों से गुजरती है?",
+        "options": [
+          "8",
+          "6",
+          "7",
+          "9"
+        ],
+        "answer_index": 0,
+        "answer": "8"
+      },
+      {
+        "id": "geography_044",
+        "question": "भारत का सबसे बड़ा पठार कौन-सा है?",
+        "options": [
+          "दक्कन का पठार",
+          "मालवा का पठार",
+          "छोटानागपुर",
+          "मेघालय पठार"
+        ],
+        "answer_index": 0,
+        "answer": "दक्कन का पठार"
+      },
+      {
+        "id": "geography_045",
+        "question": "पश्चिमी घाट की तुलना में पूर्वी घाट कैसे हैं?",
+        "options": [
+          "कम ऊँचे और असतत",
+          "अधिक ऊँचे और सतत",
+          "बर्फ से ढके",
+          "रेगिस्तानी"
+        ],
+        "answer_index": 0,
+        "answer": "कम ऊँचे और असतत"
+      },
+      {
+        "id": "geography_046",
+        "question": "किस मिट्टी में लौह तत्व अधिक होने से लाल रंग दिखता है?",
+        "options": [
+          "लाल मिट्टी",
+          "काली मिट्टी",
+          "जलोढ़ मिट्टी",
+          "लवणीय मिट्टी"
+        ],
+        "answer_index": 0,
+        "answer": "लाल मिट्टी"
+      },
+      {
+        "id": "geography_047",
+        "question": "भारत में जूट का प्रमुख उत्पादक क्षेत्र कौन-सा है?",
+        "options": [
+          "पश्चिम बंगाल",
+          "राजस्थान",
+          "पंजाब",
+          "महाराष्ट्र"
+        ],
+        "answer_index": 0,
+        "answer": "पश्चिम बंगाल"
+      },
+      {
+        "id": "geography_048",
+        "question": "रबर की खेती के लिए कौन-सी जलवायु उपयुक्त है?",
+        "options": [
+          "उष्ण और आर्द्र",
+          "शीत और शुष्क",
+          "मरुस्थलीय",
+          "ध्रुवीय"
+        ],
+        "answer_index": 0,
+        "answer": "उष्ण और आर्द्र"
+      },
+      {
+        "id": "geography_049",
+        "question": "भारत में कॉफी का प्रमुख उत्पादक राज्य कौन-सा है?",
+        "options": [
+          "कर्नाटक",
+          "बिहार",
+          "हरियाणा",
+          "उत्तर प्रदेश"
+        ],
+        "answer_index": 0,
+        "answer": "कर्नाटक"
+      },
+      {
+        "id": "geography_050",
+        "question": "किस नदी को ‘बिहार का शोक’ कहा जाता है?",
+        "options": [
+          "कोसी",
+          "गंडक",
+          "सोन",
+          "पुनपुन"
+        ],
+        "answer_index": 0,
+        "answer": "कोसी"
+      },
+      {
+        "id": "geography_051",
+        "question": "गंगा नदी बिहार में किस दिशा में बहती है?",
+        "options": [
+          "पश्चिम से पूर्व",
+          "पूर्व से पश्चिम",
+          "उत्तर से दक्षिण",
+          "दक्षिण से उत्तर"
+        ],
+        "answer_index": 0,
+        "answer": "पश्चिम से पूर्व"
+      },
+      {
+        "id": "geography_052",
+        "question": "किसे बहुउद्देशीय नदी घाटी परियोजना कहते हैं?",
+        "options": [
+          "सिंचाई, बिजली और बाढ़ नियंत्रण वाली परियोजना",
+          "केवल सड़क परियोजना",
+          "केवल वन परियोजना",
+          "केवल खनन परियोजना"
+        ],
+        "answer_index": 0,
+        "answer": "सिंचाई, बिजली और बाढ़ नियंत्रण वाली परियोजना"
+      },
+      {
+        "id": "geography_053",
+        "question": "भारत में परमाणु ऊर्जा का प्रमुख ईंधन कौन-सा है?",
+        "options": [
+          "यूरेनियम",
+          "लोहा",
+          "तांबा",
+          "चूना पत्थर"
+        ],
+        "answer_index": 0,
+        "answer": "यूरेनियम"
+      },
+      {
+        "id": "geography_054",
+        "question": "किस उद्योग को आधारभूत उद्योग कहा जाता है?",
+        "options": [
+          "लोहा-इस्पात",
+          "चीनी",
+          "कागज",
+          "रेशम"
+        ],
+        "answer_index": 0,
+        "answer": "लोहा-इस्पात"
+      },
+      {
+        "id": "geography_055",
+        "question": "किस प्रकार के संसाधन समाप्त हो सकते हैं?",
+        "options": [
+          "अनवीकरणीय",
+          "नवीकरणीय",
+          "अक्षय",
+          "मानव संसाधन"
+        ],
+        "answer_index": 0,
+        "answer": "अनवीकरणीय"
+      },
+      {
+        "id": "geography_056",
+        "question": "वनों की कटाई से कौन-सी समस्या बढ़ती है?",
+        "options": [
+          "मृदा अपरदन",
+          "मृदा निर्माण",
+          "वर्षा का स्थायी बढ़ना",
+          "हिमनद वृद्धि"
+        ],
+        "answer_index": 0,
+        "answer": "मृदा अपरदन"
+      },
+      {
+        "id": "geography_057",
+        "question": "वर्षा जल संचयन का उद्देश्य क्या है?",
+        "options": [
+          "जल संरक्षण",
+          "वायु प्रदूषण",
+          "खनिज उत्पादन",
+          "वन कटाई"
+        ],
+        "answer_index": 0,
+        "answer": "जल संरक्षण"
+      },
+      {
+        "id": "geography_058",
+        "question": "भारत में राष्ट्रीय जलमार्ग-1 किस नदी प्रणाली पर है?",
+        "options": [
+          "गंगा-भागीरथी-हुगली",
+          "ब्रह्मपुत्र",
+          "गोदावरी",
+          "नर्मदा"
+        ],
+        "answer_index": 0,
+        "answer": "गंगा-भागीरथी-हुगली"
+      },
+      {
+        "id": "geography_059",
+        "question": "कौन-सा बंदरगाह पश्चिमी तट पर है?",
+        "options": [
+          "कांडला",
+          "हल्दिया",
+          "पारादीप",
+          "विशाखापत्तनम"
+        ],
+        "answer_index": 0,
+        "answer": "कांडला"
+      },
+      {
+        "id": "geography_060",
+        "question": "कौन-सा बंदरगाह पूर्वी तट पर है?",
+        "options": [
+          "विशाखापत्तनम",
+          "मुंबई",
+          "मर्मगाओ",
+          "कांडला"
+        ],
+        "answer_index": 0,
+        "answer": "विशाखापत्तनम"
+      },
+      {
+        "id": "geography_061",
+        "question": "किसे प्रवास कहते हैं?",
+        "options": [
+          "एक स्थान से दूसरे स्थान पर निवास परिवर्तन",
+          "जन्म दर",
+          "मृत्यु दर",
+          "जनसंख्या घनत्व"
+        ],
+        "answer_index": 0,
+        "answer": "एक स्थान से दूसरे स्थान पर निवास परिवर्तन"
+      },
+      {
+        "id": "geography_062",
+        "question": "लिंगानुपात का अर्थ है—",
+        "options": [
+          "प्रति 1000 पुरुषों पर महिलाओं की संख्या",
+          "कुल जनसंख्या",
+          "जन्म दर",
+          "साक्षरता दर"
+        ],
+        "answer_index": 0,
+        "answer": "प्रति 1000 पुरुषों पर महिलाओं की संख्या"
+      },
+      {
+        "id": "geography_063",
+        "question": "भारत में साक्षरता की गणना सामान्यतः किस आयु वर्ग से की जाती है?",
+        "options": [
+          "7 वर्ष और उससे अधिक",
+          "5 वर्ष और उससे अधिक",
+          "10 वर्ष और उससे अधिक",
+          "18 वर्ष और उससे अधिक"
+        ],
+        "answer_index": 0,
+        "answer": "7 वर्ष और उससे अधिक"
+      },
+      {
+        "id": "geography_064",
+        "question": "किस क्षेत्र में मछली पकड़ना आता है?",
+        "options": [
+          "प्राथमिक गतिविधि",
+          "द्वितीयक गतिविधि",
+          "तृतीयक गतिविधि",
+          "चतुर्थक गतिविधि"
+        ],
+        "answer_index": 0,
+        "answer": "प्राथमिक गतिविधि"
+      },
+      {
+        "id": "geography_065",
+        "question": "विनिर्माण किस आर्थिक क्षेत्र में आता है?",
+        "options": [
+          "द्वितीयक",
+          "प्राथमिक",
+          "तृतीयक",
+          "चतुर्थक"
+        ],
+        "answer_index": 0,
+        "answer": "द्वितीयक"
+      },
+      {
+        "id": "geography_066",
+        "question": "सूचना प्रौद्योगिकी किस क्षेत्र का उदाहरण है?",
+        "options": [
+          "चतुर्थक गतिविधि",
+          "प्राथमिक",
+          "द्वितीयक",
+          "केवल कृषि"
+        ],
+        "answer_index": 0,
+        "answer": "चतुर्थक गतिविधि"
+      }
+    ],
+    "Political Science": [
+      {
+        "id": "political_science_002",
+        "question": "भारत का संविधान कब लागू हुआ?",
+        "options": [
+          "26 जनवरी 1950",
+          "15 अगस्त 1947",
+          "26 नवंबर 1949",
+          "2 अक्टूबर 1950"
+        ],
+        "answer_index": 0,
+        "answer": "26 जनवरी 1950"
+      },
+      {
+        "id": "political_science_003",
+        "question": "भारतीय संविधान की प्रारूप समिति के अध्यक्ष कौन थे?",
+        "options": [
+          "डॉ. बी.आर. आंबेडकर",
+          "डॉ. राजेंद्र प्रसाद",
+          "जवाहरलाल नेहरू",
+          "सरदार पटेल"
+        ],
+        "answer_index": 0,
+        "answer": "डॉ. बी.आर. आंबेडकर"
+      },
+      {
+        "id": "political_science_004",
+        "question": "भारत में मतदान की न्यूनतम आयु कितनी है?",
+        "options": [
+          "18 वर्ष",
+          "21 वर्ष",
+          " मतदान की आयु 25 वर्ष",
+          "16 वर्ष"
+        ],
+        "answer_index": 0,
+        "answer": "18 वर्ष"
+      },
+      {
+        "id": "political_science_005",
+        "question": "भारत का राष्ट्राध्यक्ष कौन होता है?",
+        "options": [
+          "राष्ट्रपति",
+          "प्रधानमंत्री",
+          "मुख्य न्यायाधीश",
+          "लोकसभा अध्यक्ष"
+        ],
+        "answer_index": 0,
+        "answer": "राष्ट्रपति"
+      },
+      {
+        "id": "political_science_006",
+        "question": "लोकसभा का सामान्य कार्यकाल कितना है?",
+        "options": [
+          "5 वर्ष",
+          "4 वर्ष",
+          "6 वर्ष",
+          "7 वर्ष"
+        ],
+        "answer_index": 0,
+        "answer": "5 वर्ष"
+      },
+      {
+        "id": "political_science_007",
+        "question": "राज्यसभा कैसी सभा है?",
+        "options": [
+          "स्थायी सदन",
+          "अस्थायी सदन",
+          "विधानसभा",
+          "स्थानीय सदन"
+        ],
+        "answer_index": 0,
+        "answer": "स्थायी सदन"
+      },
+      {
+        "id": "political_science_008",
+        "question": "भारत में सरकार की संसदीय प्रणाली किस देश से प्रेरित है?",
+        "options": [
+          "ब्रिटेन",
+          "अमेरिका",
+          "रूस",
+          "फ्रांस"
+        ],
+        "answer_index": 0,
+        "answer": "ब्रिटेन"
+      },
+      {
+        "id": "political_science_009",
+        "question": "संयुक्त राष्ट्र संघ की स्थापना कब हुई?",
+        "options": [
+          "1945",
+          "1919",
+          "1950",
+          "1965"
+        ],
+        "answer_index": 0,
+        "answer": "1945"
+      },
+      {
+        "id": "political_science_010",
+        "question": "संयुक्त राष्ट्र का मुख्यालय कहाँ है?",
+        "options": [
+          "न्यूयॉर्क",
+          "लंदन",
+          "पेरिस",
+          "जिनेवा"
+        ],
+        "answer_index": 0,
+        "answer": "न्यूयॉर्क"
+      },
+      {
+        "id": "political_science_011",
+        "question": "शीत युद्ध मुख्यतः किन दो महाशक्तियों के बीच था?",
+        "options": [
+          "अमेरिका और सोवियत संघ",
+          "भारत और चीन",
+          "ब्रिटेन और फ्रांस",
+          "जर्मनी और जापान"
+        ],
+        "answer_index": 0,
+        "answer": "अमेरिका और सोवियत संघ"
+      },
+      {
+        "id": "political_science_012",
+        "question": "गुटनिरपेक्ष आंदोलन का पहला शिखर सम्मेलन कहाँ हुआ?",
+        "options": [
+          "बेलग्रेड",
+          "दिल्ली",
+          "काहिरा",
+          "जकार्ता"
+        ],
+        "answer_index": 0,
+        "answer": "बेलग्रेड"
+      },
+      {
+        "id": "political_science_013",
+        "question": "भारत की विदेश नीति का एक प्रमुख सिद्धांत क्या रहा है?",
+        "options": [
+          "गुटनिरपेक्षता",
+          "उपनिवेशवाद",
+          "सैन्यवाद",
+          "रंगभेद"
+        ],
+        "answer_index": 0,
+        "answer": "गुटनिरपेक्षता"
+      },
+      {
+        "id": "political_science_014",
+        "question": "भारत में चुनाव कराने वाली संस्था कौन-सी है?",
+        "options": [
+          "निर्वाचन आयोग",
+          "वित्त आयोग",
+          "योजना आयोग",
+          "संघ लोक सेवा आयोग"
+        ],
+        "answer_index": 0,
+        "answer": "निर्वाचन आयोग"
+      },
+      {
+        "id": "political_science_015",
+        "question": "मौलिक अधिकार संविधान के किस भाग में हैं?",
+        "options": [
+          "भाग III",
+          "भाग I",
+          "भाग IV",
+          "भाग V"
+        ],
+        "answer_index": 0,
+        "answer": "भाग III"
+      },
+      {
+        "id": "political_science_016",
+        "question": "राज्य के नीति-निर्देशक तत्व किस भाग में हैं?",
+        "options": [
+          "भाग IV",
+          "भाग III",
+          "भाग II",
+          "भाग VI"
+        ],
+        "answer_index": 0,
+        "answer": "भाग IV"
+      },
+      {
+        "id": "political_science_017",
+        "question": "भारत का शासन किस प्रकार का है?",
+        "options": [
+          "संघीय व्यवस्था",
+          "एकात्मक राजतंत्र",
+          "सैन्य शासन",
+          "औपनिवेशिक शासन"
+        ],
+        "answer_index": 0,
+        "answer": "संघीय व्यवस्था"
+      },
+      {
+        "id": "political_science_018",
+        "question": "पंचायती राज को संवैधानिक दर्जा किस संशोधन से मिला?",
+        "options": [
+          "73वाँ",
+          "42वाँ",
+          "44वाँ",
+          "86वाँ"
+        ],
+        "answer_index": 0,
+        "answer": "73वाँ"
+      },
+      {
+        "id": "political_science_019",
+        "question": "नगरपालिकाओं से संबंधित संशोधन कौन-सा है?",
+        "options": [
+          "74वाँ",
+          "73वाँ",
+          "52वाँ",
+          "61वाँ"
+        ],
+        "answer_index": 0,
+        "answer": "74वाँ"
+      },
+      {
+        "id": "political_science_020",
+        "question": "भारत के प्रथम प्रधानमंत्री कौन थे?",
+        "options": [
+          "जवाहरलाल नेहरू",
+          "लाल बहादुर शास्त्री",
+          "सरदार पटेल",
+          "राजेंद्र प्रसाद"
+        ],
+        "answer_index": 0,
+        "answer": "जवाहरलाल नेहरू"
+      },
+      {
+        "id": "political_science_021",
+        "question": "भारत के प्रथम राष्ट्रपति कौन थे?",
+        "options": [
+          "डॉ. राजेंद्र प्रसाद",
+          "डॉ. राधाकृष्णन",
+          "जाकिर हुसैन",
+          "वी.वी. गिरि"
+        ],
+        "answer_index": 0,
+        "answer": "डॉ. राजेंद्र प्रसाद"
+      },
+      {
+        "id": "political_science_022",
+        "question": "लोकसभा में धन विधेयक कौन प्रस्तुत कर सकता है?",
+        "options": [
+          "मंत्री",
+          "कोई भी सांसद",
+          "राज्यपाल",
+          "राष्ट्रपति"
+        ],
+        "answer_index": 0,
+        "answer": "मंत्री"
+      },
+      {
+        "id": "political_science_023",
+        "question": "भारत में न्यायपालिका का सर्वोच्च न्यायालय कौन-सा है?",
+        "options": [
+          "सर्वोच्च न्यायालय",
+          "उच्च न्यायालय",
+          "जिला न्यायालय",
+          "ग्राम न्यायालय"
+        ],
+        "answer_index": 0,
+        "answer": "सर्वोच्च न्यायालय"
+      },
+      {
+        "id": "political_science_024",
+        "question": "‘सार्वभौमिक वयस्क मताधिकार’ का अर्थ क्या है?",
+        "options": [
+          "सभी वयस्क नागरिकों को मतदान का अधिकार",
+          "केवल शिक्षितों को वोट",
+          "केवल करदाताओं को वोट",
+          "केवल पुरुषों को वोट"
+        ],
+        "answer_index": 0,
+        "answer": "सभी वयस्क नागरिकों को मतदान का अधिकार"
+      },
+      {
+        "id": "political_science_025",
+        "question": "भारत में आपातकाल की घोषणा कौन करता है?",
+        "options": [
+          "राष्ट्रपति",
+          "प्रधानमंत्री अकेले",
+          "मुख्यमंत्री",
+          "लोकसभा अध्यक्ष"
+        ],
+        "answer_index": 0,
+        "answer": "राष्ट्रपति"
+      },
+      {
+        "id": "political_science_026",
+        "question": "संविधान सभा के स्थायी अध्यक्ष कौन थे?",
+        "options": [
+          "डॉ. राजेंद्र प्रसाद",
+          "सच्चिदानंद सिन्हा",
+          "बी.आर. आंबेडकर",
+          "जवाहरलाल नेहरू"
+        ],
+        "answer_index": 0,
+        "answer": "डॉ. राजेंद्र प्रसाद"
+      },
+      {
+        "id": "political_science_027",
+        "question": "भारतीय संविधान को किसने अपनाया?",
+        "options": [
+          "संविधान सभा",
+          "संसद की पहली बैठक",
+          "सर्वोच्च न्यायालय",
+          "निर्वाचन आयोग"
+        ],
+        "answer_index": 0,
+        "answer": "संविधान सभा"
+      },
+      {
+        "id": "political_science_028",
+        "question": "भारतीय संविधान की प्रस्तावना किस शब्द से शुरू होती है?",
+        "options": [
+          "हम, भारत के लोग",
+          "भारत सरकार",
+          "संसद",
+          "राष्ट्रपति"
+        ],
+        "answer_index": 0,
+        "answer": "हम, भारत के लोग"
+      },
+      {
+        "id": "political_science_029",
+        "question": "मौलिक कर्तव्य किस संशोधन द्वारा जोड़े गए?",
+        "options": [
+          "42वाँ संशोधन",
+          "44वाँ संशोधन",
+          "52वाँ संशोधन",
+          "61वाँ संशोधन"
+        ],
+        "answer_index": 0,
+        "answer": "42वाँ संशोधन"
+      },
+      {
+        "id": "political_science_030",
+        "question": "भारत में संघ की कार्यपालिका का प्रमुख कौन है?",
+        "options": [
+          "राष्ट्रपति",
+          "प्रधानमंत्री",
+          "लोकसभा अध्यक्ष",
+          "मुख्य न्यायाधीश"
+        ],
+        "answer_index": 0,
+        "answer": "राष्ट्रपति"
+      },
+      {
+        "id": "political_science_031",
+        "question": "प्रधानमंत्री की नियुक्ति कौन करता है?",
+        "options": [
+          "राष्ट्रपति",
+          "लोकसभा अध्यक्ष",
+          "मुख्य न्यायाधीश",
+          "राज्यपाल"
+        ],
+        "answer_index": 0,
+        "answer": "राष्ट्रपति"
+      },
+      {
+        "id": "political_science_032",
+        "question": "भारत में संसद के कितने सदन हैं?",
+        "options": [
+          "दो",
+          "एक",
+          "तीन",
+          "चार"
+        ],
+        "answer_index": 0,
+        "answer": "दो"
+      },
+      {
+        "id": "political_science_033",
+        "question": "राज्यपाल की नियुक्ति कौन करता है?",
+        "options": [
+          "राष्ट्रपति",
+          "मुख्यमंत्री",
+          "विधानसभा अध्यक्ष",
+          "प्रधानमंत्री सीधे"
+        ],
+        "answer_index": 0,
+        "answer": "राष्ट्रपति"
+      },
+      {
+        "id": "political_science_034",
+        "question": "संयुक्त राष्ट्र सुरक्षा परिषद के स्थायी सदस्यों की संख्या कितनी है?",
+        "options": [
+          "5",
+          "4",
+          "6",
+          "10"
+        ],
+        "answer_index": 0,
+        "answer": "5"
+      },
+      {
+        "id": "political_science_035",
+        "question": "विश्व व्यापार संगठन की स्थापना कब हुई?",
+        "options": [
+          "1995",
+          "1945",
+          "1960",
+          "2001"
+        ],
+        "answer_index": 0,
+        "answer": "1995"
+      },
+      {
+        "id": "political_science_036",
+        "question": "दक्षिण एशियाई क्षेत्रीय सहयोग संगठन (SAARC) की स्थापना कब हुई?",
+        "options": [
+          "1985",
+          "1975",
+          "1995",
+          "2005"
+        ],
+        "answer_index": 0,
+        "answer": "1985"
+      },
+      {
+        "id": "political_science_037",
+        "question": "भारत में गठबंधन सरकार का अर्थ है—",
+        "options": [
+          "कई दलों का मिलकर सरकार बनाना",
+          "एक दल का शासन",
+          "सेना का शासन",
+          "न्यायपालिका का शासन"
+        ],
+        "answer_index": 0,
+        "answer": "कई दलों का मिलकर सरकार बनाना"
+      },
+      {
+        "id": "political_science_038",
+        "question": "लोकतंत्र में अंतिम सत्ता किसमें निहित मानी जाती है?",
+        "options": [
+          "जनता",
+          "सेना",
+          "न्यायालय",
+          "नौकरशाही"
+        ],
+        "answer_index": 0,
+        "answer": "जनता"
+      },
+      {
+        "id": "political_science_039",
+        "question": "दल-बदल विरोधी कानून किस अनुसूची में है?",
+        "options": [
+          "दसवीं अनुसूची",
+          "पहली अनुसूची",
+          "पाँचवीं अनुसूची",
+          "आठवीं अनुसूची"
+        ],
+        "answer_index": 0,
+        "answer": "दसवीं अनुसूची"
+      },
+      {
+        "id": "political_science_040",
+        "question": "भारत में वित्त आयोग का गठन कौन करता है?",
+        "options": [
+          "राष्ट्रपति",
+          "प्रधानमंत्री",
+          "लोकसभा",
+          "राज्यपाल"
+        ],
+        "answer_index": 0,
+        "answer": "राष्ट्रपति"
+      },
+      {
+        "id": "political_science_041",
+        "question": "भारत के नियंत्रक एवं महालेखा परीक्षक की नियुक्ति कौन करता है?",
+        "options": [
+          "राष्ट्रपति",
+          "प्रधानमंत्री",
+          "वित्त मंत्री",
+          "मुख्य न्यायाधीश"
+        ],
+        "answer_index": 0,
+        "answer": "राष्ट्रपति"
+      },
+      {
+        "id": "political_science_042",
+        "question": "भारतीय संविधान में कितनी अनुसूचियाँ मूल रूप से थीं?",
+        "options": [
+          "8",
+          "10",
+          "12",
+          "6"
+        ],
+        "answer_index": 0,
+        "answer": "8"
+      },
+      {
+        "id": "political_science_043",
+        "question": "भारतीय संविधान में वर्तमान में कितनी अनुसूचियाँ हैं?",
+        "options": [
+          "12",
+          "8",
+          "10",
+          "14"
+        ],
+        "answer_index": 0,
+        "answer": "12"
+      },
+      {
+        "id": "political_science_044",
+        "question": "भारतीय संविधान की प्रस्तावना में ‘समाजवादी’ और ‘पंथनिरपेक्ष’ शब्द किस संशोधन से जोड़े गए?",
+        "options": [
+          "42वाँ",
+          "44वाँ",
+          "52वाँ",
+          "61वाँ"
+        ],
+        "answer_index": 0,
+        "answer": "42वाँ"
+      },
+      {
+        "id": "political_science_045",
+        "question": "भारत में राष्ट्रपति का कार्यकाल कितना है?",
+        "options": [
+          "5 वर्ष",
+          "4 वर्ष",
+          "6 वर्ष",
+          "7 वर्ष"
+        ],
+        "answer_index": 0,
+        "answer": "5 वर्ष"
+      },
+      {
+        "id": "political_science_046",
+        "question": "उपराष्ट्रपति राज्यसभा के पदेन क्या होते हैं?",
+        "options": [
+          "सभापति",
+          "उपसभापति",
+          "नेता",
+          "सचिव"
+        ],
+        "answer_index": 0,
+        "answer": "सभापति"
+      },
+      {
+        "id": "political_science_047",
+        "question": "लोकसभा की अध्यक्षता कौन करता है?",
+        "options": [
+          "अध्यक्ष/स्पीकर",
+          "राष्ट्रपति",
+          "प्रधानमंत्री",
+          "राज्यपाल"
+        ],
+        "answer_index": 0,
+        "answer": "अध्यक्ष/स्पीकर"
+      },
+      {
+        "id": "political_science_048",
+        "question": "अविश्वास प्रस्ताव किस सदन में लाया जाता है?",
+        "options": [
+          "लोकसभा",
+          "राज्यसभा",
+          "दोनों सदनों में संयुक्त रूप से",
+          "विधान परिषद"
+        ],
+        "answer_index": 0,
+        "answer": "लोकसभा"
+      },
+      {
+        "id": "political_science_049",
+        "question": "भारत में कानून बनाने का प्रमुख कार्य किसका है?",
+        "options": [
+          "संसद",
+          "निर्वाचन आयोग",
+          "नीति आयोग",
+          "सर्वोच्च न्यायालय"
+        ],
+        "answer_index": 0,
+        "answer": "संसद"
+      },
+      {
+        "id": "political_science_050",
+        "question": "संविधान संशोधन की प्रक्रिया किस अनुच्छेद में है?",
+        "options": [
+          "अनुच्छेद 368",
+          "अनुच्छेद 32",
+          "अनुच्छेद 14",
+          "अनुच्छेद 21"
+        ],
+        "answer_index": 0,
+        "answer": "अनुच्छेद 368"
+      },
+      {
+        "id": "political_science_051",
+        "question": "जीवन और व्यक्तिगत स्वतंत्रता का अधिकार किस अनुच्छेद में है?",
+        "options": [
+          "21",
+          "14",
+          "19",
+          "32"
+        ],
+        "answer_index": 0,
+        "answer": "21"
+      },
+      {
+        "id": "political_science_052",
+        "question": "समानता का अधिकार मुख्यतः किन अनुच्छेदों में है?",
+        "options": [
+          "14 से 18",
+          "19 से 22",
+          "23 से 24",
+          "25 से 28"
+        ],
+        "answer_index": 0,
+        "answer": "14 से 18"
+      },
+      {
+        "id": "political_science_053",
+        "question": "अस्पृश्यता का अंत किस अनुच्छेद में है?",
+        "options": [
+          "17",
+          "14",
+          "21",
+          "32"
+        ],
+        "answer_index": 0,
+        "answer": "17"
+      },
+      {
+        "id": "political_science_054",
+        "question": "संविधान का संरक्षक किसे कहा जाता है?",
+        "options": [
+          "सर्वोच्च न्यायालय",
+          "लोकसभा",
+          "मंत्रिपरिषद",
+          "निर्वाचन आयोग"
+        ],
+        "answer_index": 0,
+        "answer": "सर्वोच्च न्यायालय"
+      },
+      {
+        "id": "political_science_055",
+        "question": "भारत में संघ सूची, राज्य सूची और समवर्ती सूची किस अनुसूची में हैं?",
+        "options": [
+          "सातवीं",
+          "पहली",
+          "आठवीं",
+          "दसवीं"
+        ],
+        "answer_index": 0,
+        "answer": "सातवीं"
+      },
+      {
+        "id": "political_science_056",
+        "question": "भारत में भाषा संबंधी प्रावधान किस अनुसूची में हैं?",
+        "options": [
+          "आठवीं",
+          "सातवीं",
+          "दसवीं",
+          "बारहवीं"
+        ],
+        "answer_index": 0,
+        "answer": "आठवीं"
+      },
+      {
+        "id": "political_science_057",
+        "question": "भारत में राष्ट्रीय आपातकाल किस अनुच्छेद के तहत लगाया जाता है?",
+        "options": [
+          "352",
+          "356",
+          "360",
+          "368"
+        ],
+        "answer_index": 0,
+        "answer": "352"
+      },
+      {
+        "id": "political_science_058",
+        "question": "राज्य में राष्ट्रपति शासन किस अनुच्छेद के तहत लगाया जाता है?",
+        "options": [
+          "356",
+          "352",
+          "360",
+          "370"
+        ],
+        "answer_index": 0,
+        "answer": "356"
+      },
+      {
+        "id": "political_science_059",
+        "question": "वित्तीय आपातकाल किस अनुच्छेद में है?",
+        "options": [
+          "360",
+          "352",
+          "356",
+          "368"
+        ],
+        "answer_index": 0,
+        "answer": "360"
+      },
+      {
+        "id": "political_science_060",
+        "question": "भारत में योजना आयोग के स्थान पर कौन-सी संस्था बनी?",
+        "options": [
+          "नीति आयोग",
+          "वित्त आयोग",
+          "निर्वाचन आयोग",
+          "लोक सेवा आयोग"
+        ],
+        "answer_index": 0,
+        "answer": "नीति आयोग"
+      },
+      {
+        "id": "political_science_061",
+        "question": "लोकतंत्र का मूल आधार क्या है?",
+        "options": [
+          "जनभागीदारी",
+          "वंशानुगत शासन",
+          "सैन्य नियंत्रण",
+          "एकाधिकार"
+        ],
+        "answer_index": 0,
+        "answer": "जनभागीदारी"
+      },
+      {
+        "id": "political_science_062",
+        "question": "शीत युद्ध के दौरान NATO किस पक्ष का सैन्य गठबंधन था?",
+        "options": [
+          "अमेरिका के नेतृत्व वाला पश्चिमी गठबंधन",
+          "सोवियत संघ का गठबंधन",
+          "गुटनिरपेक्ष समूह",
+          "अफ्रीकी संघ"
+        ],
+        "answer_index": 0,
+        "answer": "अमेरिका के नेतृत्व वाला पश्चिमी गठबंधन"
+      },
+      {
+        "id": "political_science_063",
+        "question": "वारसा संधि किसके नेतृत्व वाले गुट से जुड़ी थी?",
+        "options": [
+          "सोवियत संघ",
+          "अमेरिका",
+          "भारत",
+          "ब्रिटेन"
+        ],
+        "answer_index": 0,
+        "answer": "सोवियत संघ"
+      },
+      {
+        "id": "political_science_064",
+        "question": "बर्लिन की दीवार कब गिरी?",
+        "options": [
+          "1989",
+          "1945",
+          "1991",
+          "2001"
+        ],
+        "answer_index": 0,
+        "answer": "1989"
+      },
+      {
+        "id": "political_science_065",
+        "question": "सोवियत संघ का विघटन किस वर्ष हुआ?",
+        "options": [
+          "1991",
+          "1985",
+          "1989",
+          "1995"
+        ],
+        "answer_index": 0,
+        "answer": "1991"
+      },
+      {
+        "id": "political_science_066",
+        "question": "यूरोपीय संघ की सामान्य मुद्रा क्या है?",
+        "options": [
+          "यूरो",
+          "डॉलर",
+          "पाउंड",
+          "रूबल"
+        ],
+        "answer_index": 0,
+        "answer": "यूरो"
+      }
+    ]
+  }
+}
