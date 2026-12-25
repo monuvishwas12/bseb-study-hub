@@ -1,11 +1,24 @@
 
+
 {
   "name": "BSEB STUDY HUB",
   "short_name": "BSEB HUB",
-  "description": "BSEB Students Study and MCQ Practice App",
-  "start_url": "/",
+  "description": "BSEB Study and MCQ Practice",
+  "start_url": "/bseb-study-hub/",
+  "scope": "/bseb-study-hub/",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#2563eb",
-  "orientation": "portrait"
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
 }
