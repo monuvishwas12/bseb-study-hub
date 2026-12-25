@@ -1,0 +1,11 @@
+
+{
+  "name": "BSEB STUDY HUB",
+  "short_name": "BSEB HUB",
+  "description": "BSEB Students Study and MCQ Practice App",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb",
+  "orientation": "portrait"
+}
