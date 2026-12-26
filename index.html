@@ -1,153 +1,148 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="hi">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#123b72">
-  <meta name="description" content="BSEB STUDY HUB - Hindi and English study practice">
-  <title>BSEB STUDY HUB</title>
-  <link rel="manifest" href="./manifest.json">
-  <link rel="icon" href="./icon.svg" type="image/svg+xml">
-  <style>
-    *{box-sizing:border-box} body{font-family:Arial,sans-serif;background:#f1f5f9;margin:0;color:#172033}
-    header{background:#123b72;color:#fff;padding:24px 16px;text-align:center}
-    header h1{margin:0 0 8px;font-size:27px} main{max-width:760px;margin:auto;padding:14px}
-    .card{background:#fff;margin:14px 0;padding:20px;border-radius:14px;box-shadow:0 2px 10px #0000000d}
-    h2{margin-top:0}.subjects{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:9px}
-    button{background:#1769aa;color:#fff;border:0;padding:12px 14px;border-radius:9px;font-size:15px;cursor:pointer}
-    button:disabled{opacity:.5}.option{display:block;width:100%;text-align:left;margin:9px 0;background:#e8f1fb;color:#123b72}
-    .option.selected{outline:3px solid #1769aa;background:#d5e8fb}.muted{color:#64748b}
-    #feedback{font-weight:bold;min-height:24px}.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
-    .secondary{background:#475569}.hidden{display:none} footer{text-align:center;padding:18px;color:#64748b;font-size:13px}
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1746a2">
+<title>BSEB STUDY HUB</title>
+<style>
+:root{--blue:#1746a2;--light:#eef4ff;--green:#16834a;--red:#c43131}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,Arial,sans-serif;background:#f4f7fc;color:#172033}
+header{background:linear-gradient(120deg,#12377f,#2863ce);color:white;padding:22px 16px;text-align:center}
+header h1{margin:0;font-size:25px}header p{margin:7px 0 0}
+main{max-width:760px;margin:18px auto;padding:0 13px}
+.panel{background:white;border-radius:16px;padding:17px;margin-bottom:15px;box-shadow:0 3px 14px #17203312}
+h2{font-size:19px;margin:0 0 12px}.subjects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+button{border:0;border-radius:11px;padding:12px 13px;font-size:15px;font-weight:650;cursor:pointer}
+.subject{background:var(--light);color:#173c83;border:1px solid #d7e4ff}
+.subject.active{background:var(--blue);color:white}
+.primary{background:var(--blue);color:white}.secondary{background:#e9eef8;color:#263b61}
+button:disabled{opacity:.5;cursor:not-allowed}
+.meta{display:flex;justify-content:space-between;gap:10px;color:#596579;font-size:13px;margin-bottom:10px}
+.track{height:9px;background:#e7edf7;border-radius:99px;overflow:hidden;margin:8px 0 16px}.bar{height:100%;background:#2c69d1;width:0}
+.question{font-size:18px;font-weight:700;line-height:1.5;margin:14px 0}
+.option{display:block;width:100%;text-align:left;background:#f6f8fc;border:1px solid #dce4f1;margin:8px 0;color:#172033;font-weight:500}
+.option.selected{border:2px solid var(--blue);background:#edf3ff}
+.option.correct{border:2px solid var(--green);background:#e9f8ef}.option.wrong{border:2px solid var(--red);background:#fff0f0}
+#feedback{font-weight:650;margin:12px 0;min-height:24px}
+.actions{display:flex;gap:9px;flex-wrap:wrap}.actions button{flex:1;min-width:120px}
+.small{font-size:13px;color:#657187;line-height:1.5}.hidden{display:none}
+footer{text-align:center;color:#6c7789;font-size:12px;padding:10px 15px 25px}
+@media(min-width:600px){.subjects{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
 </head>
 <body>
-<header>
-  <h1>📚 BSEB STUDY HUB</h1>
-  <p>आपकी पढ़ाई, आपकी सफलता | Your Smart Study Partner</p>
-</header>
+<header><h1>📘 BSEB STUDY HUB</h1><p>Class 12 Arts • Hindi + English • MCQ Practice</p></header>
 <main>
-  <section class="card">
-    <h2>स्वागत है! Welcome Students</h2>
-    <p>अपना विषय चुनें और MCQ अभ्यास शुरू करें।</p>
-    <div class="subjects" id="subjects"></div>
-    <p class="muted">अभी इसमें अभ्यास के लिए नमूना प्रश्न दिए गए हैं।</p>
-  </section>
-  <section class="card" id="quizCard">
-    <h2 id="quizTitle">MCQ Practice</h2>
-    <p id="question">ऊपर से कोई विषय चुनें।</p>
-    <div id="options"></div>
-    <p id="feedback" aria-live="polite"></p>
-    <div class="row">
-      <button id="checkBtn" disabled>उत्तर जाँचें</button>
-      <button id="nextBtn" class="secondary hidden">अगला प्रश्न</button>
-    </div>
-    <p id="progress" class="muted"></p>
-  </section>
-  <section class="card">
-    <h2>आपकी प्रगति | Your Progress</h2>
-    <p id="score">कुल सही उत्तर: 0</p>
-    <button class="secondary" id="resetBtn">स्कोर रीसेट करें</button>
-  </section>
-  <section class="card">
-    <h2>Install App</h2>
-    <p>Chrome के मेन्यू (⋮) में जाकर “Install app” या “Add to Home screen” चुनें।</p>
-    <button id="installBtn" class="hidden">Install BSEB STUDY HUB</button>
-    <p id="installHelp" class="muted">यदि Install बटन नहीं दिखता, तो Chrome मेन्यू देखें।</p>
-  </section>
+<section class="panel">
+<h2>अपना विषय चुनें / Choose Subject</h2>
+<div class="subjects" id="subjects"></div>
+<p class="small" style="margin-bottom:0">हर विषय में अभ्यास के लिए शुरुआती नमूना प्रश्न दिए गए हैं। ये आधिकारिक या सत्यापित बोर्ड प्रश्नपत्र नहीं हैं।</p>
+</section>
+<section class="panel" id="quiz">
+<div class="meta"><span id="subjectName">विषय चुनें</span><span id="counter">0 / 0</span></div>
+<div class="track"><div class="bar" id="progress"></div></div>
+<div id="questionArea">
+<p class="small">ऊपर से कोई विषय चुनकर MCQ अभ्यास शुरू करें।</p>
+</div>
+<div id="feedback" aria-live="polite"></div>
+<div class="actions">
+<button class="primary" id="checkBtn" disabled>उत्तर जाँचें / Check</button>
+<button class="secondary" id="nextBtn" disabled>अगला / Next</button>
+<button class="secondary" id="resetBtn" disabled>रीसेट / Reset</button>
+</div>
+</section>
+<section class="panel">
+<h2>आपका स्कोर / Your Score</h2>
+<p style="font-size:25px;font-weight:800;margin:0" id="score">0 सही</p>
+<p class="small" id="scoreDetail">अभी अभ्यास शुरू नहीं हुआ है।</p>
+</section>
 </main>
-<footer>BSEB STUDY HUB · Learn every day</footer>
+<footer>पढ़ाई नियमित करें • Practice consistently • BSEB STUDY HUB</footer>
 <script>
-const bank = {
-  "Hindi":[
-    {q:"हिंदी दिवस कब मनाया जाता है?",o:["14 सितंबर","15 अगस्त","26 जनवरी","2 अक्टूबर"],a:0},
-    {q:"‘कमल’ का पर्यायवाची शब्द कौन-सा है?",o:["पंकज","पवन","अनल","गगन"],a:0},
-    {q:"‘दिन’ का विलोम शब्द क्या है?",o:["प्रकाश","रात","सुबह","सूरज"],a:1}
-  ],
-  "English":[
-    {q:"Choose the correct plural of 'Child'.",o:["Childs","Children","Childes","Childrens"],a:1},
-    {q:"What is the opposite of 'Ancient'?",o:["Old","Modern","Past","Early"],a:1},
-    {q:"Choose the correct article: ___ apple.",o:["A","An","Thee","No article"],a:1}
-  ],
-  "Political Science":[
-    {q:"भारतीय संविधान कब लागू हुआ?",o:["15 अगस्त 1947","26 जनवरी 1950","26 नवंबर 1949","2 अक्टूबर 1950"],a:1},
-    {q:"भारत में मतदान की न्यूनतम आयु कितनी है?",o:["16 वर्ष","18 वर्ष","21 वर्ष","25 वर्ष"],a:1},
-    {q:"संयुक्त राष्ट्र संघ की स्थापना किस वर्ष हुई?",o:["1919","1945","1950","1965"],a:1}
-  ],
-  "Geography":[
-    {q:"भारत की सबसे लंबी नदी कौन-सी है?",o:["गंगा","गोदावरी","नर्मदा","कावेरी"],a:0},
-    {q:"कर्क रेखा भारत के कितने राज्यों से गुजरती है?",o:["6","7","8","9"],a:2},
-    {q:"काली मिट्टी किस फसल के लिए प्रसिद्ध है?",o:["चाय","कपास","जूट","गेहूँ"],a:1}
-  ],
-  "Economics":[
-    {q:"अर्थशास्त्र में मांग का सामान्य नियम क्या बताता है?",o:["कीमत बढ़े तो मांग बढ़े","कीमत घटे तो मांग घटे","कीमत बढ़े तो मांग घटे","कोई संबंध नहीं"],a:2},
-    {q:"भारत का केंद्रीय बैंक कौन है?",o:["SBI","RBI","PNB","NABARD"],a:1},
-    {q:"राष्ट्रीय आय का अर्थ क्या है?",o:["देश की कुल आय","केवल कर","केवल निर्यात","केवल बचत"],a:0}
-  ],
-  "Home Science":[
-    {q:"शरीर को ऊर्जा मुख्यतः कौन देता है?",o:["कार्बोहाइड्रेट","विटामिन","खनिज","पानी"],a:0},
-    {q:"संतुलित आहार में क्या शामिल होता है?",o:["केवल प्रोटीन","सभी आवश्यक पोषक तत्व","केवल वसा","केवल फल"],a:1},
-    {q:"विटामिन C का अच्छा स्रोत कौन है?",o:["आँवला","चावल","घी","नमक"],a:0}
-  ]
+const banks = {
+"Hindi":[
+["‘कामायनी’ के रचयिता कौन हैं?",["जयशंकर प्रसाद","प्रेमचंद","रामधारी सिंह दिनकर","महादेवी वर्मा"],0],
+["‘गोदान’ उपन्यास के लेखक कौन हैं?",["फणीश्वरनाथ रेणु","प्रेमचंद","अज्ञेय","यशपाल"],1],
+["‘रश्मिरथी’ किसकी रचना है?",["मैथिलीशरण गुप्त","सुमित्रानंदन पंत","रामधारी सिंह दिनकर","निराला"],2],
+["हिंदी दिवस कब मनाया जाता है?",["14 सितंबर","15 अगस्त","26 जनवरी","2 अक्टूबर"],0],
+["‘मैला आँचल’ के लेखक कौन हैं?",["प्रेमचंद","रेणु","दिनकर","हरिवंश राय बच्चन"],1],
+["‘साकेत’ के रचयिता कौन हैं?",["मैथिलीशरण गुप्त","जयशंकर प्रसाद","निराला","महादेवी वर्मा"],0],
+["‘पंच परमेश्वर’ कहानी किसने लिखी?",["प्रेमचंद","भीष्म साहनी","मोहन राकेश","रेणु"],0],
+["‘मधुशाला’ के कवि कौन हैं?",["दिनकर","हरिवंश राय बच्चन","निराला","पंत"],1],
+["‘आँसू’ काव्य के रचयिता कौन हैं?",["जयशंकर प्रसाद","प्रेमचंद","नागार्जुन","दिनकर"],0],
+["‘परती परिकथा’ किसकी रचना है?",["रेणु","प्रेमचंद","अज्ञेय","यशपाल"],0]
+],
+"English":[
+["Choose the correct plural of 'child'.",["Childs","Children","Childes","Childrens"],1],
+["Choose the synonym of 'Brave'.",["Cowardly","Courageous","Weak","Lazy"],1],
+["What is the past tense of 'go'?",["Goed","Gone","Went","Going"],2],
+["Choose the correct article: ___ apple.",["A","An","The","No article"],1],
+["Which is a pronoun?",["Quickly","Beautiful","They","Run"],2],
+["Choose the antonym of 'Ancient'.",["Old","Modern","Historic","Past"],1],
+["Fill in: She ___ to school every day.",["go","goes","going","gone"],1],
+["Which is a conjunction?",["And","Beautiful","Slowly","Book"],0],
+["Choose the correct spelling.",["Enviroment","Environment","Envirnoment","Enviornment"],1],
+["The noun form of 'inform' is:",["Informing","Informal","Information","Informed"],2]
+],
+"Geography":[
+["पृथ्वी का वास्तविक आकार कैसा है?",["पूर्ण गोलाकार","जियोइड","चपटा वर्ग","बेलनाकार"],1],
+["भारत की सबसे लंबी नदी कौन-सी है?",["गोदावरी","गंगा","नर्मदा","कावेरी"],1],
+["काली मिट्टी किस फसल के लिए विशेष उपयुक्त है?",["चाय","कपास","जूट","गेहूँ"],1],
+["भारत में मानसून मुख्यतः किस दिशा से आता है?",["उत्तर-पश्चिम","दक्षिण-पश्चिम","उत्तर-पूर्व","दक्षिण-पूर्व"],1],
+["जनसंख्या घनत्व का अर्थ क्या है?",["कुल जन्म","प्रति इकाई क्षेत्र जनसंख्या","कुल मृत्यु","प्रवास"],1],
+["सुंदरवन डेल्टा किन नदियों से बना है?",["गंगा-ब्रह्मपुत्र","नर्मदा-ताप्ती","गोदावरी-कृष्णा","सिंधु-झेलम"],0],
+["भारत का मानक समय किस देशांतर पर आधारित है?",["82°30′ पूर्व","90° पूर्व","75° पूर्व","68° पूर्व"],0],
+["लौह अयस्क किस प्रकार का संसाधन है?",["जैविक","खनिज","मानव","अक्षय ऊर्जा"],1],
+["थार मरुस्थल मुख्यतः किस राज्य में है?",["बिहार","राजस्थान","असम","ओडिशा"],1],
+["विश्व पर्यावरण दिवस कब मनाया जाता है?",["5 जून","22 अप्रैल","16 सितंबर","1 मई"],0]
+],
+"Political Science":[
+["भारतीय संविधान कब लागू हुआ?",["15 अगस्त 1947","26 जनवरी 1950","26 नवंबर 1949","2 अक्टूबर 1950"],1],
+["संयुक्त राष्ट्र संघ की स्थापना कब हुई?",["1945","1919","1950","1965"],0],
+["भारत में मतदान की न्यूनतम आयु कितनी है?",["16 वर्ष","18 वर्ष","21 वर्ष","25 वर्ष"],1],
+["लोकसभा का सामान्य कार्यकाल कितना है?",["4 वर्ष","5 वर्ष","6 वर्ष","7 वर्ष"],1],
+["भारत का राष्ट्राध्यक्ष कौन होता है?",["प्रधानमंत्री","राष्ट्रपति","मुख्य न्यायाधीश","राज्यपाल"],1],
+["मौलिक अधिकार संविधान के किस भाग में हैं?",["भाग I","भाग II","भाग III","भाग IV"],2],
+["भारत में संघीय व्यवस्था का अर्थ है:",["एक ही सरकार","केंद्र और राज्यों में शक्तियों का विभाजन","सेना शासन","न्यायपालिका का शासन"],1],
+["राज्यसभा का सभापति कौन होता है?",["राष्ट्रपति","उपराष्ट्रपति","प्रधानमंत्री","लोकसभा अध्यक्ष"],1],
+["भारत में चुनाव कौन कराता है?",["वित्त आयोग","निर्वाचन आयोग","योजना आयोग","UPSC"],1],
+["पंचायती राज किससे संबंधित है?",["स्थानीय स्वशासन","विदेश नीति","न्यायपालिका","रक्षा"],0]
+],
+"Economics":[
+["अर्थशास्त्र में मांग का सामान्य नियम क्या बताता है?",["कीमत बढ़े तो मांग बढ़े","कीमत बढ़े तो मांग घटे","कीमत का असर नहीं","आपूर्ति शून्य"],1],
+["भारत का केंद्रीय बैंक कौन है?",["SBI","RBI","NABARD","PNB"],1],
+["GDP का पूरा नाम क्या है?",["Gross Domestic Product","General Domestic Price","Gross Demand Product","General Development Plan"],0],
+["मुद्रास्फीति का अर्थ है:",["कीमतों में सामान्य वृद्धि","कीमतों में सामान्य गिरावट","बेरोजगारी में कमी","उत्पादन शून्य"],0],
+["भारत में योजना आयोग के स्थान पर कौन-सी संस्था बनी?",["वित्त आयोग","नीति आयोग","RBI","SEBI"],1],
+["बजट किसका वार्षिक विवरण है?",["सरकार की आय और व्यय","केवल निर्यात","केवल जनसंख्या","केवल कृषि"],0],
+["बैंक में जमा धन पर सामान्यतः क्या मिलता है?",["कर","ब्याज","जुर्माना","किराया"],1],
+["प्राथमिक क्षेत्र में कौन-सी गतिविधि आती है?",["कृषि","बैंकिंग","परिवहन","सॉफ्टवेयर"],0],
+["मांग और आपूर्ति से सामान्यतः क्या निर्धारित होता है?",["बाजार मूल्य","जनसंख्या","मौसम","भाषा"],0],
+["राष्ट्रीय आय किसका माप है?",["देश की कुल आय","केवल सरकारी आय","केवल निर्यात","केवल कर"],0]
+],
+"Home Science":[
+["संतुलित आहार में क्या शामिल होता है?",["केवल वसा","सभी आवश्यक पोषक तत्व उचित मात्रा में","केवल प्रोटीन","केवल कार्बोहाइड्रेट"],1],
+["विटामिन C का अच्छा स्रोत कौन है?",["आँवला","चावल","घी","नमक"],0],
+["शिशु के लिए सर्वोत्तम प्रारंभिक आहार क्या है?",["शहद","माँ का दूध","चाय","बिस्कुट"],1],
+["प्रोटीन का प्रमुख कार्य क्या है?",["शरीर की वृद्धि और मरम्मत","केवल ऊर्जा रोकना","रंग देना","पानी बनाना"],0],
+["आयोडीन की कमी से कौन-सा रोग हो सकता है?",["घेंघा","रिकेट्स","स्कर्वी","रतौंधी"],0],
+["खाद्य पदार्थों को ढककर रखने से क्या लाभ है?",["धूल और कीटों से बचाव","पोषण खत्म","स्वाद हमेशा बदलता","पानी बढ़ता"],0],
+["कपड़ों की धुलाई में साबुन का उपयोग किसलिए होता है?",["गंदगी हटाने","रंग बनाने","कपड़ा काटने","सिलाई करने"],0],
+["विटामिन D का प्रमुख प्राकृतिक स्रोत क्या है?",["सूर्य का प्रकाश","चीनी","नमक","चाय"],0],
+["प्राथमिक उपचार का उद्देश्य क्या है?",["तत्काल शुरुआती सहायता","सर्जरी करना","दवा बेचना","जाँच टालना"],0],
+["भोजन में स्वच्छता क्यों जरूरी है?",["बीमारियों से बचाव","भोजन का रंग बदलना","वजन बढ़ाना","खाना ठंडा करना"],0]
+]
 };
-let currentSubject="", index=0, selected=-1, score=0, answered=false;
-const subjects=document.getElementById("subjects");
-Object.keys(bank).forEach(name=>{
-  const b=document.createElement("button"); b.textContent=name;
-  b.addEventListener("click",()=>startQuiz(name)); subjects.appendChild(b);
-});
-function startQuiz(name){currentSubject=name;index=0;showQuestion();}
-function showQuestion(){
-  const item=bank[currentSubject][index]; selected=-1;answered=false;
-  document.getElementById("quizTitle").textContent=currentSubject+" MCQ";
-  document.getElementById("question").textContent=item.q;
-  document.getElementById("feedback").textContent="";
-  document.getElementById("options").innerHTML="";
-  item.o.forEach((option,i)=>{
-    const b=document.createElement("button");b.className="option";b.textContent=String.fromCharCode(65+i)+". "+option;
-    b.addEventListener("click",()=>{
-      if(answered)return; selected=i;
-      document.querySelectorAll(".option").forEach(x=>x.classList.remove("selected"));
-      b.classList.add("selected");document.getElementById("checkBtn").disabled=false;
-    });
-    document.getElementById("options").appendChild(b);
-  });
-  document.getElementById("checkBtn").disabled=true;
-  document.getElementById("nextBtn").classList.add("hidden");
-  document.getElementById("progress").textContent=`प्रश्न ${index+1} / ${bank[currentSubject].length}`;
-}
-document.getElementById("checkBtn").addEventListener("click",()=>{
-  if(selected<0||answered)return;answered=true;
-  const item=bank[currentSubject][index];
-  if(selected===item.a){score++;document.getElementById("feedback").textContent="✅ सही उत्तर!";} 
-  else document.getElementById("feedback").textContent="❌ गलत। सही उत्तर: "+item.o[item.a];
-  document.getElementById("score").textContent="कुल सही उत्तर: "+score;
-  document.getElementById("checkBtn").disabled=true;
-  document.getElementById("nextBtn").classList.remove("hidden");
-});
-document.getElementById("nextBtn").addEventListener("click",()=>{
-  index++;
-  if(index<bank[currentSubject].length)showQuestion();
-  else{
-    document.getElementById("question").textContent="अभ्यास पूरा हुआ! 🎉";
-    document.getElementById("options").innerHTML="";
-    document.getElementById("feedback").textContent=`${currentSubject}: ${score} सही उत्तरों का कुल स्कोर`;
-    document.getElementById("nextBtn").classList.add("hidden");
-    document.getElementById("progress").textContent="दूसरा विषय चुनकर अभ्यास जारी रखें।";
-  }
-});
-document.getElementById("resetBtn").addEventListener("click",()=>{
-  score=0;document.getElementById("score").textContent="कुल सही उत्तर: 0";
-});
-let installPrompt;
-window.addEventListener("beforeinstallprompt",e=>{
-  e.preventDefault();installPrompt=e;document.getElementById("installBtn").classList.remove("hidden");
-});
-document.getElementById("installBtn").addEventListener("click",async()=>{
-  if(!installPrompt)return;installPrompt.prompt();await installPrompt.userChoice;installPrompt=null;
-  document.getElementById("installBtn").classList.add("hidden");
-});
-if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("./service-worker.js").catch(()=>{}));}
+const names=Object.keys(banks);let current="",index=0,selected=-1,checked=false,correct=0,attempted=0;
+const $=id=>document.getElementById(id);
+function init(){ $("subjects").innerHTML=names.map(n=>`<button class="subject" data-sub="${n}">${n}</button>`).join("");document.querySelectorAll("[data-sub]").forEach(b=>b.onclick=()=>start(b.dataset.sub)); }
+function start(n){current=n;index=0;selected=-1;checked=false;correct=0;attempted=0;document.querySelectorAll(".subject").forEach(b=>b.classList.toggle("active",b.dataset.sub===n));$("resetBtn").disabled=false;render();}
+function render(){const q=banks[current][index];$("subjectName").textContent=current;$("counter").textContent=`${index+1} / ${banks[current].length}`;$("progress").style.width=`${(index+1)/banks[current].length*100}%`;$("questionArea").innerHTML=`<div class="question">${index+1}. ${q[0]}</div>`+q[1].map((o,i)=>`<button class="option ${selected===i?"selected":""}" data-opt="${i}" ${checked?"disabled":""}>${String.fromCharCode(65+i)}. ${o}</button>`).join("");document.querySelectorAll("[data-opt]").forEach(b=>b.onclick=()=>{if(!checked){selected=Number(b.dataset.opt);render();}});$("checkBtn").disabled=selected<0||checked;$("nextBtn").disabled=!checked;$("feedback").textContent="";$("score").textContent=`${correct} सही`;$("scoreDetail").textContent=`${attempted} प्रश्न जाँचे गए • ${current}`;}
+function check(){if(selected<0||checked)return;const q=banks[current][index];checked=true;attempted++;if(selected===q[2]){correct++;$("feedback").textContent="✅ सही उत्तर! / Correct answer";}else{$("feedback").textContent=`❌ सही उत्तर: ${String.fromCharCode(65+q[2])}. ${q[1][q[2]]}`;}const opts=document.querySelectorAll(".option");opts.forEach((b,i)=>{if(i===q[2])b.classList.add("correct");else if(i===selected)b.classList.add("wrong");b.disabled=true;});$("checkBtn").disabled=true;$("nextBtn").disabled=false;$("score").textContent=`${correct} सही`;$("scoreDetail").textContent=`${attempted} प्रश्न जाँचे गए • ${current}`;}
+function next(){if(!checked)return;if(index<banks[current].length-1){index++;selected=-1;checked=false;render();}else{$("questionArea").innerHTML=`<h2>अभ्यास पूरा हुआ! 🎉</h2><p>आपका स्कोर: <b>${correct} / ${banks[current].length}</b></p><p class="small">फिर से अभ्यास करने के लिए Reset दबाएँ या दूसरा विषय चुनें।</p>`;$("counter").textContent="Complete";$("progress").style.width="100%";$("checkBtn").disabled=true;$("nextBtn").disabled=true;$("feedback").textContent="";$("score").textContent=`${correct} / ${banks[current].length}`;}}
+function reset(){if(current)start(current);}
+$("checkBtn").onclick=check;$("nextBtn").onclick=next;$("resetBtn").onclick=reset;init();
 </script>
 </body>
 </html>
